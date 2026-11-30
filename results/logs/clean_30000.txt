@@ -1,1 +1,630 @@
+nohup: ignoring input
 vit will use the CLS token. feature_aggregation (attention_pool_2d) is ignored!
+rgb keys:          ['camera0_rgb']
+low_dim_keys keys: ['robot0_eef_pos', 'robot0_eef_rot_axis_angle', 'robot0_eef_rot_axis_angle_wrt_start', 'robot0_gripper_width']
+==> reduce pretrained obs_encorder's lr
+obs_encorder params: 151
+policy loaded | obs pose repr: relative | action pose repr: relative
+CDUMP cup-eef off=[-0.002, -0.0, -0.016] | back/geom84 n=110 F=3.1; lift/geom84 n=60 F=3.5; open/geom84 n=19 F=4.3
+seed 30000 | OK   | cup-saucer xy 0.012 m | cup z now 0.048, max 0.174, upright 1.00 | 2s elapsed
+      -> success | left gripper at step 236, 0.017 m from saucer, z 0.055, cmd 0.060 | finger/hand touches after open: 0, cup drift after release: 0.008 m | saucer moved 0.004 m, finger-saucer touch steps before/after release: 0/0
+CDUMP cup-eef off=[-0.011, -0.0, -0.011] | back/geom84 n=110 F=3.5; lift/geom84 n=60 F=2.6; open/geom84 n=19 F=3.3
+seed 30001 | OK   | cup-saucer xy 0.015 m | cup z now 0.048, max 0.150, upright 1.00 | 4s elapsed
+      -> success | left gripper at step 202, 0.022 m from saucer, z 0.048, cmd 0.061 | finger/hand touches after open: 0, cup drift after release: 0.008 m | saucer moved 0.002 m, finger-saucer touch steps before/after release: 0/0
+CDUMP cup-eef off=[0.005, 0.001, -0.007] | back/geom84 n=110 F=3.8; lift/geom84 n=60 F=3.3; open/geom84 n=19 F=3.1
+seed 30002 | OK   | cup-saucer xy 0.007 m | cup z now 0.049, max 0.179, upright 1.00 | 5s elapsed
+      -> success | left gripper at step 223, 0.010 m from saucer, z 0.048, cmd 0.061 | finger/hand touches after open: 0, cup drift after release: 0.004 m | saucer moved 0.002 m, finger-saucer touch steps before/after release: 0/0
+CDUMP cup-eef off=[0.008, 0.0, -0.009] | back/geom84 n=110 F=3.9; lift/geom84 n=60 F=4.1; open/geom84 n=19 F=1.8
+seed 30003 | OK   | cup-saucer xy 0.006 m | cup z now 0.049, max 0.179, upright 1.00 | 7s elapsed
+      -> success | left gripper at step 250, 0.007 m from saucer, z 0.049, cmd 0.061 | finger/hand touches after open: 0, cup drift after release: 0.003 m | saucer moved 0.002 m, finger-saucer touch steps before/after release: 0/0
+CDUMP cup-eef off=[0.005, 0.005, -0.007] | back/geom84 n=110 F=5.0; lift/geom84 n=60 F=4.1; open/geom84 n=19 F=1.7
+seed 30004 | OK   | cup-saucer xy 0.012 m | cup z now 0.049, max 0.198, upright 1.00 | 9s elapsed
+      -> success | left gripper at step 241, 0.018 m from saucer, z 0.048, cmd 0.062 | finger/hand touches after open: 0, cup drift after release: 0.008 m | saucer moved 0.004 m, finger-saucer touch steps before/after release: 0/0
+CDUMP cup-eef off=[0.007, 0.001, -0.003] | back/geom84 n=110 F=3.1; lift/geom84 n=60 F=3.3; open/geom84 n=20 F=1.6
+seed 30005 | OK   | cup-saucer xy 0.008 m | cup z now 0.049, max 0.169, upright 1.00 | 10s elapsed
+      -> success | left gripper at step 200, 0.013 m from saucer, z 0.048, cmd 0.061 | finger/hand touches after open: 0, cup drift after release: 0.006 m | saucer moved 0.004 m, finger-saucer touch steps before/after release: 0/0
+CDUMP cup-eef off=[-0.088, -0.162, -0.044] | back/geom1 n=110 F=1.2; lift/geom1 n=60 F=1.2; open/geom1 n=20 F=1.2
+seed 30006 | FAIL | cup-saucer xy 0.241 m | cup z now 0.030, max 0.071, upright 1.00 | 12s elapsed
+      -> slipped_from_closed_grip_far_from_saucer | left gripper at step 146, 0.241 m from saucer, z 0.071, cmd 0.050 | finger/hand touches after open: 0, cup drift after release: 0.001 m | saucer moved 0.000 m, finger-saucer touch steps before/after release: 0/0
+CDUMP cup-eef off=[0.001, 0.001, -0.011] | back/geom84 n=110 F=4.4; lift/geom84 n=60 F=3.3; open/geom84 n=19 F=2.5
+seed 30007 | OK   | cup-saucer xy 0.010 m | cup z now 0.049, max 0.172, upright 1.00 | 14s elapsed
+      -> success | left gripper at step 294, 0.015 m from saucer, z 0.048, cmd 0.064 | finger/hand touches after open: 0, cup drift after release: 0.006 m | saucer moved 0.004 m, finger-saucer touch steps before/after release: 0/0
+CDUMP cup-eef off=[0.011, 0.002, -0.008] | back/geom84 n=110 F=3.5; lift/geom84 n=60 F=3.1; open/geom84 n=19 F=3.9
+seed 30008 | OK   | cup-saucer xy 0.007 m | cup z now 0.049, max 0.183, upright 1.00 | 15s elapsed
+      -> success | left gripper at step 244, 0.010 m from saucer, z 0.050, cmd 0.061 | finger/hand touches after open: 0, cup drift after release: 0.004 m | saucer moved 0.002 m, finger-saucer touch steps before/after release: 0/0
+CDUMP cup-eef off=[0.001, 0.001, -0.014] | back/geom84 n=110 F=3.4; lift/geom84 n=60 F=3.6; open/geom84 n=19 F=2.0
+seed 30009 | OK   | cup-saucer xy 0.013 m | cup z now 0.049, max 0.193, upright 1.00 | 17s elapsed
+      -> success | left gripper at step 228, 0.019 m from saucer, z 0.049, cmd 0.064 | finger/hand touches after open: 0, cup drift after release: 0.009 m | saucer moved 0.006 m, finger-saucer touch steps before/after release: 0/0
+CDUMP cup-eef off=[-0.002, 0.001, -0.025] | back/geom84 n=110 F=4.9; lift/geom84 n=60 F=2.9; open/geom84 n=19 F=2.3
+seed 30010 | OK   | cup-saucer xy 0.011 m | cup z now 0.048, max 0.187, upright 1.00 | 18s elapsed
+      -> success | left gripper at step 229, 0.015 m from saucer, z 0.065, cmd 0.061 | finger/hand touches after open: 0, cup drift after release: 0.009 m | saucer moved 0.005 m, finger-saucer touch steps before/after release: 0/0
+CDUMP cup-eef off=[-0.006, 0.001, -0.02] | back/geom84 n=110 F=3.7; lift/geom84 n=60 F=3.3; open/geom84 n=19 F=3.3
+seed 30011 | OK   | cup-saucer xy 0.012 m | cup z now 0.048, max 0.159, upright 1.00 | 20s elapsed
+      -> success | left gripper at step 254, 0.017 m from saucer, z 0.057, cmd 0.061 | finger/hand touches after open: 0, cup drift after release: 0.007 m | saucer moved 0.004 m, finger-saucer touch steps before/after release: 0/0
+CDUMP cup-eef off=[-0.005, 0.0, -0.006] | back/geom84 n=110 F=4.4; lift/geom84 n=60 F=3.3; open/geom84 n=19 F=3.5
+seed 30012 | OK   | cup-saucer xy 0.018 m | cup z now 0.048, max 0.167, upright 1.00 | 22s elapsed
+      -> success | left gripper at step 260, 0.025 m from saucer, z 0.049, cmd 0.061 | finger/hand touches after open: 0, cup drift after release: 0.010 m | saucer moved 0.006 m, finger-saucer touch steps before/after release: 0/0
+CDUMP cup-eef off=[-0.006, -0.0, -0.023] | back/geom84 n=110 F=3.7; lift/geom84 n=60 F=3.4; open/geom84 n=19 F=2.4
+seed 30013 | OK   | cup-saucer xy 0.013 m | cup z now 0.049, max 0.140, upright 1.00 | 23s elapsed
+      -> success | left gripper at step 221, 0.019 m from saucer, z 0.053, cmd 0.061 | finger/hand touches after open: 0, cup drift after release: 0.005 m | saucer moved 0.002 m, finger-saucer touch steps before/after release: 0/0
+CDUMP cup-eef off=[0.0, -0.0, -0.007] | back/geom84 n=110 F=4.1; lift/geom84 n=60 F=3.0; open/geom84 n=19 F=2.7
+seed 30014 | OK   | cup-saucer xy 0.014 m | cup z now 0.049, max 0.210, upright 1.00 | 25s elapsed
+      -> success | left gripper at step 277, 0.020 m from saucer, z 0.050, cmd 0.061 | finger/hand touches after open: 0, cup drift after release: 0.010 m | saucer moved 0.005 m, finger-saucer touch steps before/after release: 0/0
+CDUMP cup-eef off=[0.006, 0.001, -0.004] | back/geom84 n=110 F=3.5; lift/geom84 n=60 F=3.0; open/geom84 n=19 F=1.2
+seed 30015 | OK   | cup-saucer xy 0.007 m | cup z now 0.049, max 0.195, upright 1.00 | 27s elapsed
+      -> success | left gripper at step 227, 0.012 m from saucer, z 0.048, cmd 0.061 | finger/hand touches after open: 0, cup drift after release: 0.006 m | saucer moved 0.003 m, finger-saucer touch steps before/after release: 0/0
+CDUMP cup-eef off=[0.01, 0.001, -0.004] | back/geom84 n=110 F=3.8; lift/geom84 n=60 F=3.4; open/geom84 n=20 F=2.1
+seed 30016 | OK   | cup-saucer xy 0.009 m | cup z now 0.048, max 0.204, upright 1.00 | 28s elapsed
+      -> success | left gripper at step 252, 0.013 m from saucer, z 0.048, cmd 0.061 | finger/hand touches after open: 0, cup drift after release: 0.005 m | saucer moved 0.003 m, finger-saucer touch steps before/after release: 0/0
+CDUMP cup-eef off=[0.0, 0.001, -0.002] | back/geom84 n=110 F=3.7; lift/geom84 n=60 F=3.6; open/geom84 n=19 F=4.6
+seed 30017 | OK   | cup-saucer xy 0.014 m | cup z now 0.048, max 0.168, upright 1.00 | 30s elapsed
+      -> success | left gripper at step 243, 0.021 m from saucer, z 0.049, cmd 0.061 | finger/hand touches after open: 0, cup drift after release: 0.009 m | saucer moved 0.005 m, finger-saucer touch steps before/after release: 0/0
+CDUMP cup-eef off=[-0.002, 0.003, -0.003] | back/geom84 n=110 F=4.5; lift/geom84 n=60 F=3.7; open/geom84 n=19 F=3.9
+seed 30018 | OK   | cup-saucer xy 0.015 m | cup z now 0.049, max 0.197, upright 1.00 | 32s elapsed
+      -> success | left gripper at step 316, 0.022 m from saucer, z 0.048, cmd 0.062 | finger/hand touches after open: 0, cup drift after release: 0.009 m | saucer moved 0.006 m, finger-saucer touch steps before/after release: 0/0
+CDUMP cup-eef off=[-0.003, 0.001, -0.012] | back/geom84 n=110 F=3.6; lift/geom84 n=60 F=2.8; open/geom84 n=19 F=1.5
+seed 30019 | OK   | cup-saucer xy 0.017 m | cup z now 0.049, max 0.147, upright 1.00 | 34s elapsed
+      -> success | left gripper at step 198, 0.025 m from saucer, z 0.050, cmd 0.061 | finger/hand touches after open: 0, cup drift after release: 0.010 m | saucer moved 0.005 m, finger-saucer touch steps before/after release: 0/0
+CDUMP cup-eef off=[-0.006, -0.001, -0.018] | back/geom84 n=110 F=3.8; lift/geom84 n=60 F=4.4; open/geom84 n=19 F=2.9
+seed 30020 | OK   | cup-saucer xy 0.021 m | cup z now 0.049, max 0.171, upright 1.00 | 35s elapsed
+      -> success | left gripper at step 254, 0.027 m from saucer, z 0.054, cmd 0.061 | finger/hand touches after open: 0, cup drift after release: 0.011 m | saucer moved 0.006 m, finger-saucer touch steps before/after release: 0/0
+CDUMP cup-eef off=[0.001, 0.002, -0.009] | back/geom84 n=110 F=4.1; lift/geom84 n=60 F=3.8; open/geom84 n=19 F=1.7
+seed 30021 | OK   | cup-saucer xy 0.009 m | cup z now 0.049, max 0.208, upright 1.00 | 37s elapsed
+      -> success | left gripper at step 250, 0.013 m from saucer, z 0.049, cmd 0.063 | finger/hand touches after open: 0, cup drift after release: 0.006 m | saucer moved 0.003 m, finger-saucer touch steps before/after release: 0/0
+CDUMP cup-eef off=[0.003, 0.002, -0.012] | back/geom84 n=110 F=2.7; lift/geom84 n=60 F=2.9; open/geom84 n=19 F=3.3
+seed 30022 | OK   | cup-saucer xy 0.011 m | cup z now 0.049, max 0.211, upright 1.00 | 39s elapsed
+      -> success | left gripper at step 246, 0.016 m from saucer, z 0.050, cmd 0.061 | finger/hand touches after open: 0, cup drift after release: 0.007 m | saucer moved 0.004 m, finger-saucer touch steps before/after release: 0/0
+CDUMP cup-eef off=[-0.003, 0.0, -0.006] | back/geom84 n=110 F=4.0; lift/geom84 n=60 F=3.3; open/geom84 n=19 F=2.6
+seed 30023 | OK   | cup-saucer xy 0.025 m | cup z now 0.048, max 0.164, upright 1.00 | 41s elapsed
+      -> success | left gripper at step 280, 0.035 m from saucer, z 0.049, cmd 0.062 | finger/hand touches after open: 0, cup drift after release: 0.016 m | saucer moved 0.011 m, finger-saucer touch steps before/after release: 0/0
+CDUMP cup-eef off=[0.003, 0.004, -0.002] | back/geom84 n=110 F=3.6; lift/geom84 n=60 F=3.6; open/geom84 n=19 F=3.2
+seed 30024 | OK   | cup-saucer xy 0.018 m | cup z now 0.049, max 0.195, upright 1.00 | 42s elapsed
+      -> success | left gripper at step 241, 0.028 m from saucer, z 0.048, cmd 0.069 | finger/hand touches after open: 0, cup drift after release: 0.011 m | saucer moved 0.006 m, finger-saucer touch steps before/after release: 0/0
+CDUMP cup-eef off=[-0.034, -0.007, 0.017] | back/geom1 n=110 F=1.3; lift/Ltip74 n=1 F=0.4; lift/geom1 n=38 F=1.4; lift/geom84 n=15 F=6.7; lift/hand_mesh n=3 F=2.2; open/geom84 n=19 F=2.1; open/hand_mesh n=9 F=0.8
+seed 30025 | FAIL | cup-saucer xy 0.200 m | cup z now 0.025, max 0.169, upright 0.00 | 44s elapsed
+      -> released_far_from_saucer | left gripper at step 266, 0.061 m from saucer, z 0.054, cmd 0.061 | finger/hand touches after open: 11, cup drift after release: 0.216 m | saucer moved 0.005 m, finger-saucer touch steps before/after release: 1/11
+CDUMP cup-eef off=[-0.001, 0.001, -0.012] | back/geom84 n=110 F=3.8; lift/geom84 n=60 F=4.3; open/geom84 n=19 F=3.9
+seed 30026 | OK   | cup-saucer xy 0.011 m | cup z now 0.048, max 0.181, upright 1.00 | 46s elapsed
+      -> success | left gripper at step 232, 0.017 m from saucer, z 0.048, cmd 0.062 | finger/hand touches after open: 0, cup drift after release: 0.007 m | saucer moved 0.004 m, finger-saucer touch steps before/after release: 0/0
+CDUMP cup-eef off=[0.004, 0.001, -0.008] | back/geom84 n=110 F=4.1; lift/geom84 n=60 F=2.4; open/geom84 n=19 F=1.8
+seed 30027 | OK   | cup-saucer xy 0.007 m | cup z now 0.049, max 0.194, upright 1.00 | 47s elapsed
+      -> success | left gripper at step 247, 0.010 m from saucer, z 0.049, cmd 0.061 | finger/hand touches after open: 0, cup drift after release: 0.004 m | saucer moved 0.002 m, finger-saucer touch steps before/after release: 0/0
+CDUMP cup-eef off=[0.005, 0.001, -0.005] | back/geom84 n=110 F=4.2; lift/geom84 n=60 F=5.3; open/geom84 n=19 F=4.4
+seed 30028 | OK   | cup-saucer xy 0.011 m | cup z now 0.048, max 0.207, upright 1.00 | 49s elapsed
+      -> success | left gripper at step 247, 0.016 m from saucer, z 0.049, cmd 0.061 | finger/hand touches after open: 0, cup drift after release: 0.006 m | saucer moved 0.003 m, finger-saucer touch steps before/after release: 0/0
+CDUMP cup-eef off=[0.004, 0.0, -0.0] | back/geom84 n=110 F=3.8; lift/geom84 n=60 F=3.0; open/geom84 n=19 F=2.9
+seed 30029 | OK   | cup-saucer xy 0.008 m | cup z now 0.049, max 0.183, upright 1.00 | 50s elapsed
+      -> success | left gripper at step 211, 0.012 m from saucer, z 0.048, cmd 0.060 | finger/hand touches after open: 0, cup drift after release: 0.005 m | saucer moved 0.003 m, finger-saucer touch steps before/after release: 0/0
+CDUMP cup-eef off=[0.001, 0.002, -0.015] | back/geom84 n=110 F=3.9; lift/geom84 n=60 F=4.8; open/geom84 n=19 F=4.2
+seed 30030 | OK   | cup-saucer xy 0.016 m | cup z now 0.048, max 0.225, upright 1.00 | 52s elapsed
+      -> success | left gripper at step 291, 0.024 m from saucer, z 0.050, cmd 0.061 | finger/hand touches after open: 0, cup drift after release: 0.010 m | saucer moved 0.005 m, finger-saucer touch steps before/after release: 0/0
+CDUMP cup-eef off=[0.015, 0.02, -0.027] | back/geom1 n=110 F=1.3; lift/Rtip78 n=8 F=4.1; lift/Rtip79 n=10 F=8.3; lift/Rtip80 n=9 F=5.7; lift/geom1 n=60 F=19.0; open/Rtip78 n=6 F=0.8; open/Rtip79 n=9 F=3.9; open/Rtip80 n=9 F=2.2; open/geom1 n=16 F=8.0
+seed 30031 | FAIL | cup-saucer xy 0.360 m | cup z now 0.025, max 0.130, upright -0.00 | 54s elapsed
+      -> released_far_from_saucer | left gripper at step 170, 0.379 m from saucer, z 0.125, cmd 0.061 | finger/hand touches after open: 19, cup drift after release: 0.093 m | saucer moved 0.000 m, finger-saucer touch steps before/after release: 0/0
+CDUMP cup-eef off=[0.003, 0.001, 0.003] | back/geom84 n=110 F=3.3; lift/geom84 n=60 F=5.1; lift/hand_mesh n=7 F=3.2; open/geom84 n=20 F=3.5
+seed 30032 | OK   | cup-saucer xy 0.016 m | cup z now 0.049, max 0.178, upright 1.00 | 55s elapsed
+      -> success | left gripper at step 261, 0.022 m from saucer, z 0.049, cmd 0.061 | finger/hand touches after open: 7, cup drift after release: 0.008 m | saucer moved 0.006 m, finger-saucer touch steps before/after release: 0/0
+CDUMP cup-eef off=[0.004, 0.003, -0.006] | back/geom84 n=110 F=4.2; lift/geom84 n=60 F=3.3; open/geom84 n=19 F=3.7
+seed 30033 | OK   | cup-saucer xy 0.018 m | cup z now 0.049, max 0.227, upright 1.00 | 58s elapsed
+      -> success | left gripper at step 313, 0.025 m from saucer, z 0.048, cmd 0.066 | finger/hand touches after open: 0, cup drift after release: 0.010 m | saucer moved 0.005 m, finger-saucer touch steps before/after release: 0/0
+CDUMP cup-eef off=[0.006, 0.001, -0.014] | back/geom84 n=110 F=4.7; lift/geom84 n=60 F=4.1; open/geom84 n=19 F=2.0
+seed 30034 | OK   | cup-saucer xy 0.010 m | cup z now 0.049, max 0.178, upright 1.00 | 59s elapsed
+      -> success | left gripper at step 232, 0.014 m from saucer, z 0.048, cmd 0.061 | finger/hand touches after open: 0, cup drift after release: 0.006 m | saucer moved 0.004 m, finger-saucer touch steps before/after release: 0/0
+CDUMP cup-eef off=[0.005, -0.001, -0.011] | back/geom84 n=110 F=4.2; lift/geom84 n=60 F=4.5; open/geom84 n=20 F=3.8
+seed 30035 | OK   | cup-saucer xy 0.007 m | cup z now 0.049, max 0.160, upright 1.00 | 61s elapsed
+      -> success | left gripper at step 219, 0.010 m from saucer, z 0.049, cmd 0.062 | finger/hand touches after open: 0, cup drift after release: 0.004 m | saucer moved 0.002 m, finger-saucer touch steps before/after release: 0/0
+CDUMP cup-eef off=[0.009, 0.001, 0.002] | back/geom84 n=110 F=4.4; lift/geom84 n=60 F=7.0; lift/hand_mesh n=8 F=4.6; open/geom84 n=19 F=4.3
+seed 30036 | OK   | cup-saucer xy 0.010 m | cup z now 0.048, max 0.195, upright 1.00 | 63s elapsed
+      -> success | left gripper at step 272, 0.015 m from saucer, z 0.048, cmd 0.061 | finger/hand touches after open: 8, cup drift after release: 0.007 m | saucer moved 0.002 m, finger-saucer touch steps before/after release: 0/0
+CDUMP cup-eef off=[0.011, -0.0, -0.009] | back/geom84 n=110 F=4.3; lift/geom84 n=60 F=2.8; open/geom84 n=19 F=3.7
+seed 30037 | OK   | cup-saucer xy 0.005 m | cup z now 0.049, max 0.186, upright 1.00 | 64s elapsed
+      -> success | left gripper at step 246, 0.007 m from saucer, z 0.048, cmd 0.061 | finger/hand touches after open: 0, cup drift after release: 0.003 m | saucer moved 0.002 m, finger-saucer touch steps before/after release: 0/0
+CDUMP cup-eef off=[0.003, 0.0, -0.01] | back/geom84 n=110 F=3.6; lift/geom84 n=60 F=3.8; open/geom84 n=20 F=1.5
+seed 30038 | OK   | cup-saucer xy 0.015 m | cup z now 0.049, max 0.206, upright 1.00 | 66s elapsed
+      -> success | left gripper at step 275, 0.022 m from saucer, z 0.048, cmd 0.061 | finger/hand touches after open: 0, cup drift after release: 0.009 m | saucer moved 0.005 m, finger-saucer touch steps before/after release: 0/0
+CDUMP cup-eef off=[0.001, 0.0, -0.014] | back/geom84 n=110 F=3.0; lift/geom84 n=60 F=3.8; open/geom84 n=19 F=3.5
+seed 30039 | OK   | cup-saucer xy 0.015 m | cup z now 0.049, max 0.180, upright 1.00 | 68s elapsed
+      -> success | left gripper at step 260, 0.019 m from saucer, z 0.057, cmd 0.060 | finger/hand touches after open: 0, cup drift after release: 0.009 m | saucer moved 0.005 m, finger-saucer touch steps before/after release: 0/0
+CDUMP cup-eef off=[0.005, 0.003, -0.006] | back/geom84 n=110 F=4.2; lift/geom84 n=60 F=3.4; open/geom84 n=19 F=3.6
+seed 30040 | OK   | cup-saucer xy 0.010 m | cup z now 0.048, max 0.187, upright 1.00 | 69s elapsed
+      -> success | left gripper at step 220, 0.014 m from saucer, z 0.049, cmd 0.063 | finger/hand touches after open: 0, cup drift after release: 0.006 m | saucer moved 0.004 m, finger-saucer touch steps before/after release: 0/0
+CDUMP cup-eef off=[0.003, 0.001, -0.011] | back/geom84 n=110 F=4.1; lift/geom84 n=60 F=4.5; open/geom84 n=19 F=3.8
+seed 30041 | OK   | cup-saucer xy 0.012 m | cup z now 0.048, max 0.225, upright 1.00 | 71s elapsed
+      -> success | left gripper at step 275, 0.017 m from saucer, z 0.051, cmd 0.060 | finger/hand touches after open: 0, cup drift after release: 0.010 m | saucer moved 0.008 m, finger-saucer touch steps before/after release: 0/0
+CDUMP cup-eef off=[-0.004, 0.001, -0.022] | back/geom84 n=110 F=3.2; lift/geom84 n=60 F=3.3; open/geom84 n=19 F=2.4
+seed 30042 | OK   | cup-saucer xy 0.010 m | cup z now 0.048, max 0.172, upright 1.00 | 73s elapsed
+      -> success | left gripper at step 228, 0.013 m from saucer, z 0.058, cmd 0.061 | finger/hand touches after open: 0, cup drift after release: 0.005 m | saucer moved 0.003 m, finger-saucer touch steps before/after release: 0/0
+CDUMP cup-eef off=[0.003, 0.001, 0.005] | back/geom84 n=110 F=3.8; lift/geom84 n=60 F=5.8; lift/hand_mesh n=13 F=4.2; open/geom84 n=19 F=3.7; open/hand_mesh n=16 F=2.4
+seed 30043 | OK   | cup-saucer xy 0.013 m | cup z now 0.048, max 0.191, upright 1.00 | 75s elapsed
+      -> success | left gripper at step 275, 0.019 m from saucer, z 0.048, cmd 0.080 | finger/hand touches after open: 24, cup drift after release: 0.010 m | saucer moved 0.008 m, finger-saucer touch steps before/after release: 0/0
+CDUMP cup-eef off=[0.012, 0.001, -0.004] | back/geom84 n=110 F=3.9; lift/geom84 n=60 F=3.1; open/geom84 n=19 F=3.8
+seed 30044 | OK   | cup-saucer xy 0.006 m | cup z now 0.049, max 0.166, upright 1.00 | 76s elapsed
+      -> success | left gripper at step 229, 0.008 m from saucer, z 0.049, cmd 0.060 | finger/hand touches after open: 0, cup drift after release: 0.003 m | saucer moved 0.002 m, finger-saucer touch steps before/after release: 0/0
+CDUMP cup-eef off=[0.02, 0.018, -0.012] | back/geom1 n=110 F=0.8; lift/Rtip80 n=12 F=1.7; lift/Rtip82 n=2 F=0.5; lift/geom1 n=53 F=1.4; lift/geom84 n=7 F=2.6; open/Rtip78 n=8 F=18.0; open/Rtip79 n=1 F=0.0; open/Rtip80 n=17 F=22.9; open/Rtip82 n=5 F=4.1; open/geom84 n=17 F=38.9
+seed 30045 | FAIL | cup-saucer xy 0.097 m | cup z now 0.030, max 0.177, upright 1.00 | 78s elapsed
+      -> released_on_saucer_then_SAUCER_PUSHED_AWAY | left gripper at step 247, 0.009 m from saucer, z 0.045, cmd 0.080 | finger/hand touches after open: 27, cup drift after release: 0.003 m | saucer moved 0.076 m, finger-saucer touch steps before/after release: 0/0
+CDUMP cup-eef off=[0.0, 0.001, -0.01] | back/geom84 n=110 F=3.9; lift/geom84 n=60 F=4.0; open/geom84 n=19 F=4.2
+seed 30046 | OK   | cup-saucer xy 0.012 m | cup z now 0.048, max 0.189, upright 1.00 | 80s elapsed
+      -> success | left gripper at step 268, 0.017 m from saucer, z 0.052, cmd 0.061 | finger/hand touches after open: 0, cup drift after release: 0.006 m | saucer moved 0.003 m, finger-saucer touch steps before/after release: 0/0
+CDUMP cup-eef off=[-0.023, 0.011, 0.004] | back/geom1 n=110 F=1.0; lift/geom1 n=60 F=2.1; lift/hand_mesh n=2 F=0.7; open/Rtip78 n=2 F=10.9; open/Rtip79 n=4 F=17.2; open/Rtip80 n=3 F=13.1; open/Rtip81 n=1 F=13.4; open/geom1 n=7 F=1.1; open/geom84 n=3 F=74.4; open/hand_mesh n=4 F=30.2
+seed 30047 | FAIL | cup-saucer xy 0.240 m | cup z now 0.030, max 0.213, upright 1.00 | 82s elapsed
+      -> slipped_from_closed_grip_near_saucer | left gripper at step 306, 0.025 m from saucer, z 0.043, cmd 0.056 | finger/hand touches after open: 3, cup drift after release: 0.000 m | saucer moved 0.220 m, finger-saucer touch steps before/after release: 1/0
+CDUMP cup-eef off=[0.186, -0.25, -0.007] | back/geom1 n=110 F=0.8; lift/geom1 n=60 F=0.8; open/geom1 n=19 F=0.8
+seed 30048 | FAIL | cup-saucer xy 0.331 m | cup z now 0.030, max 0.073, upright 1.00 | 84s elapsed
+      -> slipped_from_closed_grip_far_from_saucer | left gripper at step 169, 0.339 m from saucer, z 0.073, cmd 0.056 | finger/hand touches after open: 0, cup drift after release: 0.000 m | saucer moved 0.000 m, finger-saucer touch steps before/after release: 0/0
+CDUMP cup-eef off=[0.001, 0.001, 0.005] | back/geom84 n=110 F=3.8; lift/geom84 n=60 F=12.1; lift/hand_mesh n=12 F=10.5; open/geom84 n=20 F=5.0; open/hand_mesh n=5 F=2.6
+seed 30049 | OK   | cup-saucer xy 0.015 m | cup z now 0.048, max 0.194, upright 1.00 | 86s elapsed
+      -> success | left gripper at step 283, 0.021 m from saucer, z 0.048, cmd 0.061 | finger/hand touches after open: 17, cup drift after release: 0.009 m | saucer moved 0.005 m, finger-saucer touch steps before/after release: 0/0
+CDUMP cup-eef off=[0.002, 0.001, -0.005] | back/geom84 n=110 F=3.4; lift/geom84 n=60 F=4.4; open/geom84 n=19 F=3.3
+seed 30050 | OK   | cup-saucer xy 0.014 m | cup z now 0.048, max 0.206, upright 1.00 | 88s elapsed
+      -> success | left gripper at step 260, 0.020 m from saucer, z 0.049, cmd 0.060 | finger/hand touches after open: 0, cup drift after release: 0.009 m | saucer moved 0.005 m, finger-saucer touch steps before/after release: 0/0
+CDUMP cup-eef off=[0.006, 0.002, -0.004] | back/geom84 n=110 F=3.8; lift/geom84 n=60 F=3.4; open/geom84 n=19 F=3.6
+seed 30051 | OK   | cup-saucer xy 0.009 m | cup z now 0.049, max 0.188, upright 1.00 | 90s elapsed
+      -> success | left gripper at step 221, 0.015 m from saucer, z 0.049, cmd 0.060 | finger/hand touches after open: 0, cup drift after release: 0.007 m | saucer moved 0.004 m, finger-saucer touch steps before/after release: 0/0
+CDUMP cup-eef off=[-0.04, -0.122, -0.061] | back/geom1 n=110 F=1.2; lift/geom1 n=60 F=1.2; open/geom1 n=20 F=1.2
+seed 30052 | FAIL | cup-saucer xy 0.219 m | cup z now 0.030, max 0.042, upright 1.00 | 91s elapsed
+      -> never_lifted | finger/hand touches after open: 0, cup drift after release: 0.000 m | saucer moved 0.000 m, finger-saucer touch steps before/after release: 0/0
+CDUMP cup-eef off=[0.009, 0.001, 0.001] | back/geom84 n=110 F=4.0; lift/geom84 n=60 F=3.2; lift/hand_mesh n=1 F=0.4; open/geom84 n=20 F=3.5
+seed 30053 | OK   | cup-saucer xy 0.008 m | cup z now 0.048, max 0.192, upright 1.00 | 92s elapsed
+      -> success | left gripper at step 216, 0.012 m from saucer, z 0.048, cmd 0.060 | finger/hand touches after open: 1, cup drift after release: 0.006 m | saucer moved 0.004 m, finger-saucer touch steps before/after release: 0/0
+CDUMP cup-eef off=[0.001, -0.0, -0.021] | back/geom84 n=110 F=4.3; lift/geom84 n=60 F=3.3; open/geom84 n=20 F=3.3
+seed 30054 | OK   | cup-saucer xy 0.013 m | cup z now 0.048, max 0.190, upright 1.00 | 94s elapsed
+      -> success | left gripper at step 233, 0.015 m from saucer, z 0.067, cmd 0.060 | finger/hand touches after open: 0, cup drift after release: 0.006 m | saucer moved 0.004 m, finger-saucer touch steps before/after release: 0/0
+CDUMP cup-eef off=[-0.011, 0.001, -0.008] | back/geom84 n=110 F=4.1; lift/geom84 n=60 F=3.5; open/geom84 n=19 F=2.0
+seed 30055 | OK   | cup-saucer xy 0.016 m | cup z now 0.048, max 0.145, upright 1.00 | 95s elapsed
+      -> success | left gripper at step 226, 0.024 m from saucer, z 0.049, cmd 0.061 | finger/hand touches after open: 0, cup drift after release: 0.009 m | saucer moved 0.003 m, finger-saucer touch steps before/after release: 0/0
+CDUMP cup-eef off=[-0.005, -0.0, -0.007] | back/geom84 n=110 F=4.0; lift/geom84 n=60 F=2.7; open/geom84 n=19 F=3.7
+seed 30056 | OK   | cup-saucer xy 0.018 m | cup z now 0.049, max 0.164, upright 1.00 | 97s elapsed
+      -> success | left gripper at step 279, 0.026 m from saucer, z 0.049, cmd 0.061 | finger/hand touches after open: 0, cup drift after release: 0.010 m | saucer moved 0.006 m, finger-saucer touch steps before/after release: 0/0
+CDUMP cup-eef off=[0.005, 0.0, -0.0] | back/geom84 n=110 F=3.3; lift/geom84 n=60 F=3.4; open/geom84 n=19 F=1.9
+seed 30057 | OK   | cup-saucer xy 0.015 m | cup z now 0.048, max 0.213, upright 1.00 | 99s elapsed
+      -> success | left gripper at step 273, 0.021 m from saucer, z 0.048, cmd 0.062 | finger/hand touches after open: 0, cup drift after release: 0.008 m | saucer moved 0.004 m, finger-saucer touch steps before/after release: 0/0
+CDUMP cup-eef off=[-0.0, 0.002, -0.012] | back/geom84 n=110 F=3.6; lift/geom84 n=60 F=4.1; open/geom84 n=19 F=2.6
+seed 30058 | OK   | cup-saucer xy 0.009 m | cup z now 0.048, max 0.227, upright 1.00 | 101s elapsed
+      -> success | left gripper at step 259, 0.014 m from saucer, z 0.048, cmd 0.060 | finger/hand touches after open: 0, cup drift after release: 0.006 m | saucer moved 0.003 m, finger-saucer touch steps before/after release: 0/0
+CDUMP cup-eef off=[0.009, 0.0, -0.01] | back/geom84 n=110 F=3.6; lift/geom84 n=60 F=3.4; open/geom84 n=19 F=2.3
+seed 30059 | OK   | cup-saucer xy 0.011 m | cup z now 0.048, max 0.183, upright 1.00 | 102s elapsed
+      -> success | left gripper at step 245, 0.015 m from saucer, z 0.050, cmd 0.060 | finger/hand touches after open: 0, cup drift after release: 0.009 m | saucer moved 0.007 m, finger-saucer touch steps before/after release: 0/0
+CDUMP cup-eef off=[0.038, -0.012, 0.005] | back/geom0 n=39 F=45.6; back/geom1 n=68 F=1.9; lift/geom1 n=21 F=2.1; lift/geom84 n=39 F=2.5; open/Ltip71 n=3 F=21.8; open/Ltip73 n=1 F=5.1; open/geom84 n=11 F=30.2; open/hand_mesh n=6 F=20.6
+seed 30060 | FAIL | cup-saucer xy 0.583 m | cup z now -0.725, max 0.194, upright -0.00 | 104s elapsed
+      -> released_on_saucer_then_disturbed | left gripper at step 232, 0.015 m from saucer, z 0.048, cmd 0.080 | finger/hand touches after open: 3, cup drift after release: 0.530 m | saucer moved 0.017 m, finger-saucer touch steps before/after release: 0/1
+CDUMP cup-eef off=[-0.0, 0.001, 0.004] | back/geom84 n=110 F=3.6; lift/geom84 n=60 F=10.7; lift/hand_mesh n=10 F=9.2; open/geom84 n=19 F=3.4; open/hand_mesh n=5 F=1.5
+seed 30061 | OK   | cup-saucer xy 0.019 m | cup z now 0.048, max 0.192, upright 1.00 | 106s elapsed
+      -> success | left gripper at step 305, 0.027 m from saucer, z 0.048, cmd 0.061 | finger/hand touches after open: 15, cup drift after release: 0.009 m | saucer moved 0.006 m, finger-saucer touch steps before/after release: 0/0
+CDUMP cup-eef off=[0.005, 0.005, -0.004] | back/geom84 n=110 F=4.3; lift/geom84 n=60 F=4.0; open/geom84 n=20 F=3.7
+seed 30062 | OK   | cup-saucer xy 0.015 m | cup z now 0.048, max 0.229, upright 1.00 | 108s elapsed
+      -> success | left gripper at step 289, 0.021 m from saucer, z 0.048, cmd 0.062 | finger/hand touches after open: 0, cup drift after release: 0.008 m | saucer moved 0.005 m, finger-saucer touch steps before/after release: 0/0
+CDUMP cup-eef off=[-0.001, 0.002, -0.012] | back/geom84 n=110 F=3.8; lift/geom84 n=60 F=3.9; open/geom84 n=19 F=2.7
+seed 30063 | OK   | cup-saucer xy 0.014 m | cup z now 0.048, max 0.201, upright 1.00 | 110s elapsed
+      -> success | left gripper at step 243, 0.023 m from saucer, z 0.049, cmd 0.061 | finger/hand touches after open: 0, cup drift after release: 0.010 m | saucer moved 0.005 m, finger-saucer touch steps before/after release: 0/0
+CDUMP cup-eef off=[0.002, 0.002, -0.008] | back/geom84 n=110 F=4.3; lift/geom84 n=60 F=3.6; open/geom84 n=19 F=3.4
+seed 30064 | OK   | cup-saucer xy 0.017 m | cup z now 0.048, max 0.201, upright 1.00 | 111s elapsed
+      -> success | left gripper at step 276, 0.022 m from saucer, z 0.050, cmd 0.060 | finger/hand touches after open: 0, cup drift after release: 0.008 m | saucer moved 0.004 m, finger-saucer touch steps before/after release: 0/0
+CDUMP cup-eef off=[-0.0, 0.001, 0.004] | back/geom1 n=47 F=0.9; back/geom84 n=63 F=3.5; lift/geom84 n=56 F=30.2; lift/hand_mesh n=9 F=37.8; open/geom84 n=19 F=4.4; open/hand_mesh n=17 F=3.3
+seed 30065 | FAIL | cup-saucer xy 0.271 m | cup z now 0.025, max 0.186, upright 0.00 | 113s elapsed
+      -> released_on_saucer_then_disturbed | left gripper at step 309, 0.024 m from saucer, z 0.048, cmd 0.080 | finger/hand touches after open: 23, cup drift after release: 0.251 m | saucer moved 0.021 m, finger-saucer touch steps before/after release: 0/1
+CDUMP cup-eef off=[0.002, 0.0, -0.016] | back/geom84 n=110 F=5.4; lift/geom84 n=60 F=3.3; open/geom84 n=19 F=3.0
+seed 30066 | OK   | cup-saucer xy 0.012 m | cup z now 0.048, max 0.243, upright 1.00 | 115s elapsed
+      -> success | left gripper at step 274, 0.016 m from saucer, z 0.051, cmd 0.061 | finger/hand touches after open: 0, cup drift after release: 0.008 m | saucer moved 0.004 m, finger-saucer touch steps before/after release: 0/0
+CDUMP cup-eef off=[0.003, 0.005, -0.006] | back/geom84 n=110 F=4.3; lift/geom84 n=60 F=3.3; open/geom84 n=19 F=3.3
+seed 30067 | OK   | cup-saucer xy 0.017 m | cup z now 0.048, max 0.196, upright 1.00 | 117s elapsed
+      -> success | left gripper at step 265, 0.025 m from saucer, z 0.049, cmd 0.066 | finger/hand touches after open: 0, cup drift after release: 0.011 m | saucer moved 0.005 m, finger-saucer touch steps before/after release: 0/0
+CDUMP cup-eef off=[0.006, 0.001, 0.003] | back/geom84 n=110 F=3.5; lift/geom84 n=60 F=2.8; open/geom84 n=20 F=1.8
+seed 30068 | OK   | cup-saucer xy 0.012 m | cup z now 0.049, max 0.270, upright 1.00 | 119s elapsed
+      -> success | left gripper at step 308, 0.017 m from saucer, z 0.048, cmd 0.061 | finger/hand touches after open: 0, cup drift after release: 0.008 m | saucer moved 0.005 m, finger-saucer touch steps before/after release: 0/0
+CDUMP cup-eef off=[-0.003, 0.0, -0.018] | back/geom84 n=110 F=3.9; lift/geom84 n=60 F=2.8; open/geom84 n=19 F=2.4
+seed 30069 | OK   | cup-saucer xy 0.015 m | cup z now 0.049, max 0.165, upright 1.00 | 121s elapsed
+      -> success | left gripper at step 231, 0.020 m from saucer, z 0.059, cmd 0.062 | finger/hand touches after open: 0, cup drift after release: 0.009 m | saucer moved 0.005 m, finger-saucer touch steps before/after release: 0/0
+CDUMP cup-eef off=[0.003, -0.001, -0.009] | back/geom84 n=110 F=3.8; lift/geom84 n=60 F=4.4; open/geom84 n=19 F=3.3
+seed 30070 | OK   | cup-saucer xy 0.010 m | cup z now 0.049, max 0.185, upright 1.00 | 122s elapsed
+      -> success | left gripper at step 251, 0.015 m from saucer, z 0.048, cmd 0.060 | finger/hand touches after open: 0, cup drift after release: 0.006 m | saucer moved 0.003 m, finger-saucer touch steps before/after release: 0/0
+CDUMP cup-eef off=[-0.003, 0.002, -0.018] | back/geom84 n=110 F=3.3; lift/geom84 n=60 F=2.6; open/geom84 n=19 F=3.1
+seed 30071 | OK   | cup-saucer xy 0.015 m | cup z now 0.048, max 0.194, upright 1.00 | 124s elapsed
+      -> success | left gripper at step 279, 0.020 m from saucer, z 0.057, cmd 0.061 | finger/hand touches after open: 0, cup drift after release: 0.009 m | saucer moved 0.005 m, finger-saucer touch steps before/after release: 0/0
+CDUMP cup-eef off=[0.003, 0.004, -0.005] | back/geom84 n=110 F=3.3; lift/geom84 n=60 F=3.7; open/geom84 n=19 F=2.9
+seed 30072 | OK   | cup-saucer xy 0.016 m | cup z now 0.048, max 0.225, upright 1.00 | 126s elapsed
+      -> success | left gripper at step 287, 0.022 m from saucer, z 0.048, cmd 0.060 | finger/hand touches after open: 0, cup drift after release: 0.009 m | saucer moved 0.006 m, finger-saucer touch steps before/after release: 0/0
+CDUMP cup-eef off=[0.003, 0.003, 0.002] | back/geom84 n=110 F=3.2; lift/geom84 n=60 F=2.4; lift/hand_mesh n=1 F=0.2; open/geom84 n=19 F=2.9
+seed 30073 | OK   | cup-saucer xy 0.016 m | cup z now 0.048, max 0.202, upright 1.00 | 128s elapsed
+      -> success | left gripper at step 283, 0.024 m from saucer, z 0.048, cmd 0.062 | finger/hand touches after open: 1, cup drift after release: 0.009 m | saucer moved 0.006 m, finger-saucer touch steps before/after release: 0/0
+CDUMP cup-eef off=[0.004, 0.004, -0.007] | back/geom84 n=110 F=2.7; lift/geom84 n=60 F=3.9; open/geom84 n=19 F=3.3
+seed 30074 | OK   | cup-saucer xy 0.011 m | cup z now 0.048, max 0.179, upright 1.00 | 130s elapsed
+      -> success | left gripper at step 241, 0.017 m from saucer, z 0.049, cmd 0.063 | finger/hand touches after open: 0, cup drift after release: 0.007 m | saucer moved 0.004 m, finger-saucer touch steps before/after release: 0/0
+CDUMP cup-eef off=[-0.1, -0.25, -0.016] | back/geom1 n=110 F=0.7; lift/geom1 n=60 F=0.7; open/geom1 n=19 F=0.7
+seed 30075 | FAIL | cup-saucer xy 0.496 m | cup z now 0.025, max 0.093, upright -0.00 | 132s elapsed
+      -> slipped_from_closed_grip_far_from_saucer | left gripper at step 154, 0.230 m from saucer, z 0.088, cmd 0.050 | finger/hand touches after open: 0, cup drift after release: 0.267 m | saucer moved 0.000 m, finger-saucer touch steps before/after release: 0/0
+CDUMP cup-eef off=[0.003, 0.0, 0.001] | back/geom84 n=110 F=3.7; lift/geom84 n=60 F=3.6; lift/hand_mesh n=1 F=0.1; open/geom84 n=19 F=4.0
+seed 30076 | OK   | cup-saucer xy 0.015 m | cup z now 0.049, max 0.193, upright 1.00 | 134s elapsed
+      -> success | left gripper at step 301, 0.020 m from saucer, z 0.048, cmd 0.060 | finger/hand touches after open: 1, cup drift after release: 0.007 m | saucer moved 0.004 m, finger-saucer touch steps before/after release: 0/0
+CDUMP cup-eef off=[-0.001, 0.001, -0.018] | back/geom84 n=110 F=4.2; lift/geom84 n=60 F=3.5; open/geom84 n=19 F=4.0
+seed 30077 | OK   | cup-saucer xy 0.014 m | cup z now 0.048, max 0.183, upright 1.00 | 135s elapsed
+      -> success | left gripper at step 231, 0.018 m from saucer, z 0.059, cmd 0.060 | finger/hand touches after open: 0, cup drift after release: 0.009 m | saucer moved 0.005 m, finger-saucer touch steps before/after release: 0/0
+CDUMP cup-eef off=[-0.004, 0.001, -0.008] | back/geom84 n=110 F=3.5; lift/geom84 n=60 F=3.2; open/geom84 n=19 F=2.0
+seed 30078 | OK   | cup-saucer xy 0.015 m | cup z now 0.049, max 0.184, upright 1.00 | 137s elapsed
+      -> success | left gripper at step 235, 0.022 m from saucer, z 0.048, cmd 0.061 | finger/hand touches after open: 0, cup drift after release: 0.005 m | saucer moved 0.003 m, finger-saucer touch steps before/after release: 0/0
+CDUMP cup-eef off=[0.004, 0.001, -0.004] | back/geom84 n=110 F=3.1; lift/geom84 n=60 F=2.6; open/geom84 n=19 F=3.4
+seed 30079 | OK   | cup-saucer xy 0.012 m | cup z now 0.049, max 0.203, upright 1.00 | 138s elapsed
+      -> success | left gripper at step 257, 0.016 m from saucer, z 0.048, cmd 0.061 | finger/hand touches after open: 0, cup drift after release: 0.006 m | saucer moved 0.006 m, finger-saucer touch steps before/after release: 0/0
+CDUMP cup-eef off=[0.101, -0.016, -0.034] | back/geom1 n=110 F=1.0; lift/geom1 n=60 F=1.0; open/geom1 n=20 F=1.0
+seed 30080 | FAIL | cup-saucer xy 0.377 m | cup z now 0.025, max 0.154, upright -0.00 | 140s elapsed
+      -> slipped_from_closed_grip_far_from_saucer | left gripper at step 179, 0.239 m from saucer, z 0.154, cmd 0.050 | finger/hand touches after open: 0, cup drift after release: 0.386 m | saucer moved 0.000 m, finger-saucer touch steps before/after release: 0/0
+CDUMP cup-eef off=[0.001, 0.0, 0.0] | back/geom84 n=110 F=3.3; lift/geom84 n=60 F=3.7; open/geom84 n=20 F=3.7
+seed 30081 | OK   | cup-saucer xy 0.013 m | cup z now 0.049, max 0.174, upright 1.00 | 142s elapsed
+      -> success | left gripper at step 241, 0.019 m from saucer, z 0.049, cmd 0.061 | finger/hand touches after open: 0, cup drift after release: 0.009 m | saucer moved 0.005 m, finger-saucer touch steps before/after release: 0/0
+CDUMP cup-eef off=[0.008, 0.002, 0.004] | back/geom84 n=110 F=1.0; lift/geom84 n=60 F=10.4; lift/hand_mesh n=11 F=9.0; open/geom84 n=19 F=8.8; open/hand_mesh n=12 F=5.4
+seed 30082 | OK   | cup-saucer xy 0.015 m | cup z now 0.048, max 0.202, upright 1.00 | 143s elapsed
+      -> success | left gripper at step 247, 0.016 m from saucer, z 0.048, cmd 0.080 | finger/hand touches after open: 18, cup drift after release: 0.008 m | saucer moved 0.004 m, finger-saucer touch steps before/after release: 0/0
+CDUMP cup-eef off=[-0.007, 0.001, -0.016] | back/geom84 n=110 F=3.2; lift/geom84 n=60 F=3.0; open/geom84 n=19 F=3.2
+seed 30083 | OK   | cup-saucer xy 0.022 m | cup z now 0.049, max 0.181, upright 1.00 | 145s elapsed
+      -> success | left gripper at step 253, 0.028 m from saucer, z 0.050, cmd 0.061 | finger/hand touches after open: 0, cup drift after release: 0.009 m | saucer moved 0.006 m, finger-saucer touch steps before/after release: 0/0
+CDUMP cup-eef off=[0.007, 0.001, -0.009] | back/geom84 n=110 F=5.0; lift/geom84 n=60 F=3.4; open/geom84 n=19 F=2.6
+seed 30084 | OK   | cup-saucer xy 0.012 m | cup z now 0.049, max 0.178, upright 1.00 | 146s elapsed
+      -> success | left gripper at step 227, 0.018 m from saucer, z 0.048, cmd 0.060 | finger/hand touches after open: 0, cup drift after release: 0.008 m | saucer moved 0.004 m, finger-saucer touch steps before/after release: 0/0
+CDUMP cup-eef off=[0.004, 0.001, -0.019] | back/geom84 n=110 F=2.6; lift/geom84 n=60 F=1.9; open/geom84 n=19 F=2.4
+seed 30085 | OK   | cup-saucer xy 0.008 m | cup z now 0.048, max 0.182, upright 1.00 | 148s elapsed
+      -> success | left gripper at step 233, 0.011 m from saucer, z 0.061, cmd 0.061 | finger/hand touches after open: 0, cup drift after release: 0.005 m | saucer moved 0.004 m, finger-saucer touch steps before/after release: 0/0
+CDUMP cup-eef off=[0.004, 0.001, -0.012] | back/geom84 n=110 F=3.7; lift/geom84 n=60 F=3.7; open/geom84 n=19 F=3.9
+seed 30086 | OK   | cup-saucer xy 0.014 m | cup z now 0.049, max 0.213, upright 1.00 | 150s elapsed
+      -> success | left gripper at step 272, 0.021 m from saucer, z 0.048, cmd 0.061 | finger/hand touches after open: 0, cup drift after release: 0.009 m | saucer moved 0.004 m, finger-saucer touch steps before/after release: 0/0
+CDUMP cup-eef off=[-0.003, 0.0, -0.027] | back/geom84 n=110 F=3.9; lift/geom84 n=60 F=2.0; open/geom84 n=19 F=3.3
+seed 30087 | OK   | cup-saucer xy 0.012 m | cup z now 0.048, max 0.189, upright 1.00 | 151s elapsed
+      -> success | left gripper at step 231, 0.015 m from saucer, z 0.068, cmd 0.061 | finger/hand touches after open: 0, cup drift after release: 0.007 m | saucer moved 0.005 m, finger-saucer touch steps before/after release: 0/0
+CDUMP cup-eef off=[0.004, 0.002, -0.009] | back/geom84 n=110 F=4.3; lift/geom84 n=60 F=3.1; open/geom84 n=19 F=1.8
+seed 30088 | OK   | cup-saucer xy 0.014 m | cup z now 0.048, max 0.206, upright 1.00 | 153s elapsed
+      -> success | left gripper at step 249, 0.022 m from saucer, z 0.048, cmd 0.061 | finger/hand touches after open: 0, cup drift after release: 0.008 m | saucer moved 0.003 m, finger-saucer touch steps before/after release: 0/0
+CDUMP cup-eef off=[0.001, 0.002, -0.003] | back/geom84 n=110 F=3.1; lift/geom84 n=60 F=2.4; open/geom84 n=20 F=3.3
+seed 30089 | OK   | cup-saucer xy 0.018 m | cup z now 0.049, max 0.184, upright 1.00 | 155s elapsed
+      -> success | left gripper at step 253, 0.027 m from saucer, z 0.048, cmd 0.061 | finger/hand touches after open: 0, cup drift after release: 0.011 m | saucer moved 0.006 m, finger-saucer touch steps before/after release: 0/0
+CDUMP cup-eef off=[-0.002, 0.002, -0.011] | back/geom84 n=110 F=4.5; lift/geom84 n=60 F=3.5; open/geom84 n=19 F=2.4
+seed 30090 | OK   | cup-saucer xy 0.011 m | cup z now 0.049, max 0.181, upright 1.00 | 156s elapsed
+      -> success | left gripper at step 221, 0.016 m from saucer, z 0.050, cmd 0.060 | finger/hand touches after open: 0, cup drift after release: 0.006 m | saucer moved 0.004 m, finger-saucer touch steps before/after release: 0/0
+CDUMP cup-eef off=[0.006, 0.002, 0.004] | back/geom1 n=45 F=1.9; back/geom84 n=63 F=3.8; lift/geom84 n=57 F=14.7; lift/hand_mesh n=10 F=14.8; open/geom84 n=20 F=4.3; open/hand_mesh n=15 F=2.6
+seed 30091 | FAIL | cup-saucer xy 0.286 m | cup z now 0.025, max 0.200, upright 0.00 | 158s elapsed
+      -> released_on_saucer_then_disturbed | left gripper at step 271, 0.016 m from saucer, z 0.047, cmd 0.080 | finger/hand touches after open: 21, cup drift after release: 0.253 m | saucer moved 0.012 m, finger-saucer touch steps before/after release: 0/3
+CDUMP cup-eef off=[0.001, 0.001, -0.019] | back/geom84 n=110 F=3.8; lift/geom84 n=60 F=2.8; open/geom84 n=18 F=3.4
+seed 30092 | OK   | cup-saucer xy 0.012 m | cup z now 0.049, max 0.182, upright 1.00 | 160s elapsed
+      -> success | left gripper at step 233, 0.017 m from saucer, z 0.063, cmd 0.061 | finger/hand touches after open: 0, cup drift after release: 0.008 m | saucer moved 0.006 m, finger-saucer touch steps before/after release: 0/0
+CDUMP cup-eef off=[-0.007, 0.0, -0.018] | back/geom84 n=110 F=3.8; lift/geom84 n=60 F=3.2; open/geom84 n=19 F=2.0
+seed 30093 | OK   | cup-saucer xy 0.011 m | cup z now 0.049, max 0.151, upright 1.00 | 161s elapsed
+      -> success | left gripper at step 205, 0.016 m from saucer, z 0.060, cmd 0.062 | finger/hand touches after open: 0, cup drift after release: 0.008 m | saucer moved 0.004 m, finger-saucer touch steps before/after release: 0/0
+CDUMP cup-eef off=[0.005, 0.006, -0.001] | back/geom84 n=110 F=4.2; lift/geom84 n=60 F=2.7; open/geom84 n=20 F=2.5
+seed 30094 | OK   | cup-saucer xy 0.011 m | cup z now 0.049, max 0.195, upright 1.00 | 163s elapsed
+      -> success | left gripper at step 257, 0.017 m from saucer, z 0.048, cmd 0.062 | finger/hand touches after open: 0, cup drift after release: 0.007 m | saucer moved 0.005 m, finger-saucer touch steps before/after release: 0/0
+CDUMP cup-eef off=[0.005, 0.001, -0.007] | back/geom84 n=110 F=4.2; lift/geom84 n=60 F=3.4; open/geom84 n=20 F=2.0
+seed 30095 | OK   | cup-saucer xy 0.008 m | cup z now 0.048, max 0.179, upright 1.00 | 165s elapsed
+      -> success | left gripper at step 237, 0.012 m from saucer, z 0.048, cmd 0.062 | finger/hand touches after open: 0, cup drift after release: 0.006 m | saucer moved 0.004 m, finger-saucer touch steps before/after release: 0/0
+CDUMP cup-eef off=[0.047, 0.001, 0.011] | back/geom84 n=110 F=4.1; lift/geom84 n=60 F=7.2; lift/hand_mesh n=11 F=2.5; open/geom84 n=19 F=5.0; open/hand_mesh n=17 F=3.2
+seed 30096 | FAIL | cup-saucer xy 0.040 m | cup z now 0.043, max 0.262, upright -0.00 | 167s elapsed
+      -> released_on_saucer_then_disturbed | left gripper at step 320, 0.026 m from saucer, z 0.055, cmd 0.080 | finger/hand touches after open: 23, cup drift after release: 0.027 m | saucer moved 0.006 m, finger-saucer touch steps before/after release: 0/0
+CDUMP cup-eef off=[0.01, 0.005, 0.001] | back/geom84 n=110 F=4.2; lift/geom84 n=60 F=3.9; open/geom84 n=19 F=2.4
+seed 30097 | OK   | cup-saucer xy 0.011 m | cup z now 0.048, max 0.273, upright 1.00 | 169s elapsed
+      -> success | left gripper at step 315, 0.018 m from saucer, z 0.048, cmd 0.066 | finger/hand touches after open: 0, cup drift after release: 0.008 m | saucer moved 0.005 m, finger-saucer touch steps before/after release: 0/0
+CDUMP cup-eef off=[0.008, 0.001, -0.006] | back/geom84 n=110 F=3.8; lift/geom84 n=60 F=3.5; open/geom84 n=20 F=2.4
+seed 30098 | OK   | cup-saucer xy 0.007 m | cup z now 0.048, max 0.141, upright 1.00 | 171s elapsed
+      -> success | left gripper at step 301, 0.009 m from saucer, z 0.048, cmd 0.062 | finger/hand touches after open: 0, cup drift after release: 0.005 m | saucer moved 0.006 m, finger-saucer touch steps before/after release: 0/0
+CDUMP cup-eef off=[0.004, 0.001, -0.02] | back/geom84 n=110 F=4.4; lift/geom84 n=60 F=4.2; open/geom84 n=19 F=2.9
+seed 30099 | OK   | cup-saucer xy 0.009 m | cup z now 0.048, max 0.184, upright 1.00 | 173s elapsed
+      -> success | left gripper at step 225, 0.014 m from saucer, z 0.049, cmd 0.061 | finger/hand touches after open: 0, cup drift after release: 0.006 m | saucer moved 0.003 m, finger-saucer touch steps before/after release: 0/0
+CDUMP cup-eef off=[0.001, 0.002, -0.015] | back/geom84 n=110 F=2.8; lift/geom84 n=60 F=3.5; open/geom84 n=19 F=2.0
+seed 30100 | OK   | cup-saucer xy 0.007 m | cup z now 0.048, max 0.197, upright 1.00 | 174s elapsed
+      -> success | left gripper at step 249, 0.010 m from saucer, z 0.048, cmd 0.065 | finger/hand touches after open: 0, cup drift after release: 0.005 m | saucer moved 0.002 m, finger-saucer touch steps before/after release: 0/0
+CDUMP cup-eef off=[0.003, 0.001, 0.001] | back/geom84 n=110 F=3.0; lift/geom84 n=60 F=3.6; lift/hand_mesh n=3 F=0.2; open/geom84 n=19 F=1.6
+seed 30101 | OK   | cup-saucer xy 0.009 m | cup z now 0.049, max 0.182, upright 1.00 | 176s elapsed
+      -> success | left gripper at step 290, 0.014 m from saucer, z 0.049, cmd 0.060 | finger/hand touches after open: 3, cup drift after release: 0.007 m | saucer moved 0.003 m, finger-saucer touch steps before/after release: 0/0
+CDUMP cup-eef off=[-0.004, 0.002, -0.015] | back/geom84 n=110 F=4.6; lift/geom84 n=60 F=3.6; open/geom84 n=19 F=3.3
+seed 30102 | OK   | cup-saucer xy 0.019 m | cup z now 0.049, max 0.181, upright 1.00 | 178s elapsed
+      -> success | left gripper at step 250, 0.025 m from saucer, z 0.053, cmd 0.061 | finger/hand touches after open: 0, cup drift after release: 0.011 m | saucer moved 0.006 m, finger-saucer touch steps before/after release: 0/0
+CDUMP cup-eef off=[0.01, 0.001, -0.004] | back/geom84 n=110 F=3.5; lift/geom84 n=60 F=3.9; open/geom84 n=19 F=1.7
+seed 30103 | OK   | cup-saucer xy 0.007 m | cup z now 0.048, max 0.178, upright 1.00 | 180s elapsed
+      -> success | left gripper at step 248, 0.010 m from saucer, z 0.048, cmd 0.061 | finger/hand touches after open: 0, cup drift after release: 0.004 m | saucer moved 0.002 m, finger-saucer touch steps before/after release: 0/0
+CDUMP cup-eef off=[0.006, -0.0, -0.002] | back/geom84 n=110 F=3.8; lift/geom84 n=60 F=3.5; open/geom84 n=19 F=3.0
+seed 30104 | OK   | cup-saucer xy 0.008 m | cup z now 0.048, max 0.178, upright 1.00 | 181s elapsed
+      -> success | left gripper at step 223, 0.013 m from saucer, z 0.050, cmd 0.061 | finger/hand touches after open: 0, cup drift after release: 0.007 m | saucer moved 0.006 m, finger-saucer touch steps before/after release: 0/0
+CDUMP cup-eef off=[0.026, 0.003, -0.001] | back/geom84 n=110 F=3.3; lift/geom84 n=60 F=3.9; open/geom84 n=19 F=3.1
+seed 30105 | OK   | cup-saucer xy 0.009 m | cup z now 0.048, max 0.182, upright 1.00 | 183s elapsed
+      -> success | left gripper at step 298, 0.014 m from saucer, z 0.049, cmd 0.060 | finger/hand touches after open: 0, cup drift after release: 0.007 m | saucer moved 0.002 m, finger-saucer touch steps before/after release: 0/0
+CDUMP cup-eef off=[-0.122, -0.117, -0.005] | back/geom1 n=110 F=1.3; lift/geom1 n=60 F=1.3; open/geom1 n=19 F=1.3
+seed 30106 | FAIL | cup-saucer xy 0.395 m | cup z now 0.025, max 0.154, upright -0.00 | 185s elapsed
+      -> slipped_from_closed_grip_far_from_saucer | left gripper at step 200, 0.166 m from saucer, z 0.136, cmd 0.050 | finger/hand touches after open: 0, cup drift after release: 0.275 m | saucer moved 0.005 m, finger-saucer touch steps before/after release: 0/12
+CDUMP cup-eef off=[0.008, -0.0, 0.0] | back/geom84 n=110 F=3.9; lift/geom84 n=60 F=2.6; open/geom84 n=19 F=2.0
+seed 30107 | OK   | cup-saucer xy 0.009 m | cup z now 0.048, max 0.186, upright 1.00 | 187s elapsed
+      -> success | left gripper at step 237, 0.014 m from saucer, z 0.048, cmd 0.061 | finger/hand touches after open: 0, cup drift after release: 0.007 m | saucer moved 0.004 m, finger-saucer touch steps before/after release: 0/0
+CDUMP cup-eef off=[0.001, 0.002, -0.008] | back/geom84 n=110 F=3.1; lift/geom84 n=60 F=3.2; open/geom84 n=19 F=2.0
+seed 30108 | OK   | cup-saucer xy 0.016 m | cup z now 0.048, max 0.193, upright 1.00 | 189s elapsed
+      -> success | left gripper at step 318, 0.022 m from saucer, z 0.049, cmd 0.061 | finger/hand touches after open: 0, cup drift after release: 0.008 m | saucer moved 0.005 m, finger-saucer touch steps before/after release: 0/0
+CDUMP cup-eef off=[0.003, 0.0, -0.008] | back/geom84 n=110 F=3.9; lift/geom84 n=60 F=3.7; open/geom84 n=19 F=3.9
+seed 30109 | OK   | cup-saucer xy 0.007 m | cup z now 0.049, max 0.181, upright 1.00 | 190s elapsed
+      -> success | left gripper at step 219, 0.011 m from saucer, z 0.050, cmd 0.061 | finger/hand touches after open: 0, cup drift after release: 0.005 m | saucer moved 0.004 m, finger-saucer touch steps before/after release: 0/0
+CDUMP cup-eef off=[0.006, 0.001, 0.005] | back/geom84 n=110 F=3.5; lift/geom84 n=60 F=9.6; lift/hand_mesh n=11 F=9.3; open/geom84 n=19 F=3.9
+seed 30110 | OK   | cup-saucer xy 0.015 m | cup z now 0.048, max 0.194, upright 1.00 | 192s elapsed
+      -> success | left gripper at step 235, 0.022 m from saucer, z 0.049, cmd 0.061 | finger/hand touches after open: 11, cup drift after release: 0.009 m | saucer moved 0.006 m, finger-saucer touch steps before/after release: 0/0
+CDUMP cup-eef off=[0.01, 0.001, -0.002] | back/geom84 n=110 F=1.0; lift/geom84 n=60 F=3.9; open/geom84 n=19 F=1.3
+seed 30111 | OK   | cup-saucer xy 0.010 m | cup z now 0.048, max 0.171, upright 1.00 | 194s elapsed
+      -> success | left gripper at step 246, 0.012 m from saucer, z 0.049, cmd 0.060 | finger/hand touches after open: 0, cup drift after release: 0.005 m | saucer moved 0.004 m, finger-saucer touch steps before/after release: 0/0
+CDUMP cup-eef off=[0.01, 0.003, 0.002] | back/geom84 n=110 F=1.0; lift/geom84 n=60 F=1.9; lift/hand_mesh n=1 F=0.5; open/geom84 n=19 F=2.0
+seed 30112 | OK   | cup-saucer xy 0.012 m | cup z now 0.048, max 0.206, upright 1.00 | 195s elapsed
+      -> success | left gripper at step 267, 0.013 m from saucer, z 0.048, cmd 0.062 | finger/hand touches after open: 1, cup drift after release: 0.006 m | saucer moved 0.007 m, finger-saucer touch steps before/after release: 0/0
+CDUMP cup-eef off=[0.005, 0.005, -0.0] | back/geom84 n=110 F=3.2; lift/geom84 n=60 F=3.3; open/geom84 n=19 F=3.0
+seed 30113 | OK   | cup-saucer xy 0.011 m | cup z now 0.048, max 0.197, upright 1.00 | 197s elapsed
+      -> success | left gripper at step 241, 0.018 m from saucer, z 0.049, cmd 0.063 | finger/hand touches after open: 0, cup drift after release: 0.008 m | saucer moved 0.005 m, finger-saucer touch steps before/after release: 0/0
+CDUMP cup-eef off=[0.004, -0.0, -0.004] | back/geom84 n=110 F=4.6; lift/geom84 n=60 F=2.6; open/geom84 n=19 F=2.1
+seed 30114 | OK   | cup-saucer xy 0.012 m | cup z now 0.048, max 0.188, upright 1.00 | 199s elapsed
+      -> success | left gripper at step 274, 0.018 m from saucer, z 0.049, cmd 0.060 | finger/hand touches after open: 0, cup drift after release: 0.008 m | saucer moved 0.004 m, finger-saucer touch steps before/after release: 0/0
+CDUMP cup-eef off=[0.002, 0.001, -0.01] | back/geom84 n=110 F=3.1; lift/geom84 n=60 F=4.3; open/geom84 n=19 F=3.1
+seed 30115 | OK   | cup-saucer xy 0.008 m | cup z now 0.048, max 0.170, upright 1.00 | 201s elapsed
+      -> success | left gripper at step 243, 0.012 m from saucer, z 0.050, cmd 0.061 | finger/hand touches after open: 0, cup drift after release: 0.005 m | saucer moved 0.004 m, finger-saucer touch steps before/after release: 0/0
+CDUMP cup-eef off=[-0.0, 0.003, -0.0] | back/geom84 n=110 F=3.5; lift/geom84 n=60 F=3.8; open/geom84 n=19 F=3.9
+seed 30116 | OK   | cup-saucer xy 0.012 m | cup z now 0.048, max 0.186, upright 1.00 | 203s elapsed
+      -> success | left gripper at step 338, 0.018 m from saucer, z 0.049, cmd 0.071 | finger/hand touches after open: 0, cup drift after release: 0.007 m | saucer moved 0.004 m, finger-saucer touch steps before/after release: 0/0
+CDUMP cup-eef off=[0.006, 0.0, 0.002] | back/geom84 n=110 F=5.1; lift/geom84 n=60 F=2.1; open/geom84 n=19 F=3.0
+seed 30117 | OK   | cup-saucer xy 0.011 m | cup z now 0.048, max 0.183, upright 1.00 | 204s elapsed
+      -> success | left gripper at step 235, 0.016 m from saucer, z 0.048, cmd 0.060 | finger/hand touches after open: 0, cup drift after release: 0.007 m | saucer moved 0.004 m, finger-saucer touch steps before/after release: 0/0
+CDUMP cup-eef off=[0.006, 0.002, -0.006] | back/geom84 n=110 F=3.8; lift/geom84 n=60 F=4.4; open/geom84 n=19 F=2.9
+seed 30118 | OK   | cup-saucer xy 0.009 m | cup z now 0.048, max 0.212, upright 1.00 | 206s elapsed
+      -> success | left gripper at step 292, 0.014 m from saucer, z 0.049, cmd 0.062 | finger/hand touches after open: 0, cup drift after release: 0.006 m | saucer moved 0.003 m, finger-saucer touch steps before/after release: 0/0
+CDUMP cup-eef off=[0.001, 0.002, -0.013] | back/geom84 n=110 F=4.4; lift/geom84 n=60 F=3.3; open/geom84 n=19 F=2.6
+seed 30119 | OK   | cup-saucer xy 0.013 m | cup z now 0.049, max 0.185, upright 1.00 | 208s elapsed
+      -> success | left gripper at step 271, 0.019 m from saucer, z 0.051, cmd 0.061 | finger/hand touches after open: 0, cup drift after release: 0.010 m | saucer moved 0.005 m, finger-saucer touch steps before/after release: 0/0
+
+POLICY success: 106/120 = 88% (+/- 6%)
+GTSEED 30000 success           g0 l(mm)=-5.8,-0.1,-5.8 tilt=1.00 w=0.050 | g1 l(mm)=-6.1,+0.0,-3.0 tilt=1.00 w=0.049 | maxsep 0.017
+GTSEED 30001 success           g0 l(mm)=-11.7,+0.0,+6.2 tilt=1.00 w=0.049 | g1 l(mm)=-12.0,-0.0,+6.9 tilt=1.00 w=0.049 | maxsep 0.022
+GTSEED 30002 success           g0 l(mm)=+0.5,+0.0,+6.0 tilt=1.00 w=0.049 | g1 l(mm)=+0.0,-0.0,+6.7 tilt=1.00 w=0.049 | maxsep 0.018
+GTSEED 30003 success           g0 l(mm)=+2.5,-0.3,-8.7 tilt=1.00 w=0.050 | g1 l(mm)=+2.5,+0.0,-5.8 tilt=1.00 w=0.049 | maxsep 0.013
+GTSEED 30004 success           g0 l(mm)=-3.1,+0.2,+2.9 tilt=1.00 w=0.050 | g1 l(mm)=-4.4,-0.0,+5.5 tilt=1.00 w=0.049 | maxsep 0.018
+GTSEED 30005 success           g0 l(mm)=-0.8,-0.0,+0.8 tilt=1.00 w=0.049 | g1 l(mm)=-0.8,-0.0,+0.9 tilt=1.00 w=0.049 | maxsep 0.011
+GTSEED 30006 failed_after_lift g0 l(mm)=-12.4,+0.1,-0.0 tilt=1.00 w=0.049 | g1 l(mm)=-15.1,+0.1,+4.8 tilt=1.00 w=0.048 | maxsep 0.233
+GTSEED 30007 success           g0 l(mm)=-5.1,+1.6,-7.6 tilt=1.00 w=0.053 | g1 l(mm)=-5.4,-0.0,-0.3 tilt=1.00 w=0.049 | maxsep 0.011
+GTSEED 30008 success           g0 l(mm)=+1.6,-0.4,-8.6 tilt=1.00 w=0.050 | g1 l(mm)=+1.8,+0.0,-5.1 tilt=1.00 w=0.049 | maxsep 0.012
+GTSEED 30009 success           g0 l(mm)=-3.9,-0.0,+1.5 tilt=1.00 w=0.049 | g1 l(mm)=-4.4,-0.0,+2.8 tilt=1.00 w=0.049 | maxsep 0.016
+GTSEED 30010 success           g0 l(mm)=-4.2,-0.0,-3.4 tilt=1.00 w=0.049 | g1 l(mm)=-4.6,-0.0,-2.3 tilt=1.00 w=0.049 | maxsep 0.027
+GTSEED 30011 success           g0 l(mm)=-9.1,-0.1,-5.7 tilt=1.00 w=0.050 | g1 l(mm)=-9.7,+0.0,-1.1 tilt=1.00 w=0.049 | maxsep 0.022
+GTSEED 30012 success           g0 l(mm)=-8.5,-0.1,-7.1 tilt=1.00 w=0.050 | g1 l(mm)=-8.7,+0.0,-0.6 tilt=1.00 w=0.049 | maxsep 0.012
+GTSEED 30013 success           g0 l(mm)=-9.1,+0.0,+1.0 tilt=1.00 w=0.049 | g1 l(mm)=-11.1,-0.1,+3.5 tilt=1.00 w=0.049 | maxsep 0.025
+GTSEED 30014 success           g0 l(mm)=-4.5,-0.1,-7.9 tilt=1.00 w=0.049 | g1 l(mm)=-4.4,-0.1,-3.9 tilt=1.00 w=0.049 | maxsep 0.009
+GTSEED 30015 success           g0 l(mm)=-1.4,-0.1,+0.2 tilt=1.00 w=0.049 | g1 l(mm)=-1.1,+0.1,+0.4 tilt=1.00 w=0.049 | maxsep 0.012
+GTSEED 30016 success           g0 l(mm)=+3.1,-0.0,-5.5 tilt=1.00 w=0.049 | g1 l(mm)=+1.6,+0.0,-3.5 tilt=1.00 w=0.049 | maxsep 0.014
+GTSEED 30017 success           g0 l(mm)=-8.3,+0.0,+1.3 tilt=1.00 w=0.049 | g1 l(mm)=-8.3,+0.0,+1.7 tilt=1.00 w=0.049 | maxsep 0.017
+GTSEED 30018 success           g0 l(mm)=-6.8,-0.1,-8.0 tilt=1.00 w=0.050 | g1 l(mm)=-7.1,+0.0,-0.4 tilt=1.00 w=0.049 | maxsep 0.015
+GTSEED 30019 success           g0 l(mm)=-7.0,+0.0,-0.3 tilt=1.00 w=0.049 | g1 l(mm)=-8.6,-0.0,+2.3 tilt=1.00 w=0.050 | maxsep 0.014
+GTSEED 30020 success           g0 l(mm)=-8.9,+0.1,-5.7 tilt=1.00 w=0.050 | g1 l(mm)=-10.0,+0.0,-1.1 tilt=1.00 w=0.049 | maxsep 0.020
+GTSEED 30021 success           g0 l(mm)=-3.3,+0.2,-5.9 tilt=1.00 w=0.050 | g1 l(mm)=-4.2,-0.0,-4.1 tilt=1.00 w=0.049 | maxsep 0.009
+GTSEED 30022 success           g0 l(mm)=-3.1,+0.0,-0.7 tilt=1.00 w=0.049 | g1 l(mm)=-4.1,-0.1,+1.1 tilt=1.00 w=0.050 | maxsep 0.013
+GTSEED 30023 success           g0 l(mm)=-9.4,-0.2,-6.8 tilt=1.00 w=0.050 | g1 l(mm)=-8.8,+0.0,+0.7 tilt=1.00 w=0.049 | maxsep 0.013
+GTSEED 30024 success           g0 l(mm)=-8.3,+0.0,+2.7 tilt=1.00 w=0.049 | g1 l(mm)=-8.9,+0.0,+4.4 tilt=1.00 w=0.049 | maxsep 0.021
+GTSEED 30025 failed_after_lift g0 l(mm)=-9.7,+0.1,-5.9 tilt=1.00 w=0.050 | g1 l(mm)=-10.0,+0.0,-0.8 tilt=1.00 w=0.049 | maxsep 0.044
+GTSEED 30026 success           g0 l(mm)=-8.6,+0.0,+5.7 tilt=1.00 w=0.049 | g1 l(mm)=-8.4,-0.0,+6.1 tilt=1.00 w=0.049 | maxsep 0.022
+GTSEED 30027 success           g0 l(mm)=-3.1,-0.0,+8.8 tilt=1.00 w=0.049 | g1 l(mm)=-3.2,+0.0,+10.1 tilt=1.00 w=0.049 | maxsep 0.023
+GTSEED 30028 success           g0 l(mm)=-3.2,-0.1,+5.1 tilt=1.00 w=0.049 | g1 l(mm)=-3.2,+0.0,+6.4 tilt=1.00 w=0.049 | maxsep 0.020
+GTSEED 30029 success           g0 l(mm)=-1.3,-0.0,-3.1 tilt=1.00 w=0.049 | g1 l(mm)=-1.3,-0.0,-3.1 tilt=1.00 w=0.049 | maxsep 0.008
+GTSEED 30030 success           g0 l(mm)=-6.3,+0.1,+0.7 tilt=1.00 w=0.050 | g1 l(mm)=-8.2,-0.2,+4.9 tilt=1.00 w=0.050 | maxsep 0.023
+GTSEED 30031 failed_after_lift g0 l(mm)=-15.4,-0.2,-7.9 tilt=1.00 w=0.048 | g1 l(mm)=-16.9,-0.1,-3.2 tilt=1.00 w=0.047 | maxsep 0.105
+GTSEED 30032 success           g0 l(mm)=-5.4,+0.2,+14.3 tilt=1.00 w=0.050 | g1 l(mm)=-7.3,+0.0,+17.3 tilt=1.00 w=0.050 | maxsep 0.035
+GTSEED 30033 success           g0 l(mm)=-4.2,-0.3,-7.2 tilt=1.00 w=0.050 | g1 l(mm)=-5.1,+0.1,-2.0 tilt=1.00 w=0.049 | maxsep 0.015
+GTSEED 30034 success           g0 l(mm)=+2.7,-0.0,+2.3 tilt=1.00 w=0.049 | g1 l(mm)=+2.2,-0.0,+3.8 tilt=1.00 w=0.049 | maxsep 0.019
+GTSEED 30035 success           g0 l(mm)=-3.4,-0.0,+4.1 tilt=1.00 w=0.049 | g1 l(mm)=-3.8,+0.0,+6.5 tilt=1.00 w=0.049 | maxsep 0.016
+GTSEED 30036 success           g0 l(mm)=+0.3,-0.2,-7.5 tilt=1.00 w=0.050 | g1 l(mm)=-0.1,+0.1,-4.4 tilt=1.00 w=0.049 | maxsep 0.013
+GTSEED 30037 success           g0 l(mm)=-0.2,+0.0,+3.0 tilt=1.00 w=0.050 | g1 l(mm)=-0.4,+0.0,+3.2 tilt=1.00 w=0.050 | maxsep 0.019
+GTSEED 30038 success           g0 l(mm)=-3.4,-0.2,-7.9 tilt=1.00 w=0.050 | g1 l(mm)=-2.9,+0.0,-4.9 tilt=1.00 w=0.049 | maxsep 0.018
+GTSEED 30039 success           g0 l(mm)=-3.9,-1.7,-8.2 tilt=1.00 w=0.052 | g1 l(mm)=-3.6,+0.1,-3.5 tilt=1.00 w=0.049 | maxsep 0.016
+GTSEED 30040 success           g0 l(mm)=-5.0,-0.0,+1.9 tilt=1.00 w=0.049 | g1 l(mm)=-4.9,+0.0,+2.1 tilt=1.00 w=0.049 | maxsep 0.014
+GTSEED 30041 success           g0 l(mm)=-3.4,-0.0,-7.7 tilt=1.00 w=0.050 | g1 l(mm)=-3.7,+0.1,-3.3 tilt=1.00 w=0.050 | maxsep 0.012
+GTSEED 30042 success           g0 l(mm)=-6.0,-0.0,-1.5 tilt=1.00 w=0.049 | g1 l(mm)=-6.8,-0.0,+0.6 tilt=1.00 w=0.049 | maxsep 0.024
+GTSEED 30043 success           g0 l(mm)=-4.3,+0.1,+4.1 tilt=1.00 w=0.050 | g1 l(mm)=-4.7,+0.0,+7.8 tilt=1.00 w=0.049 | maxsep 0.021
+GTSEED 30044 success           g0 l(mm)=+4.1,-0.2,-8.8 tilt=1.00 w=0.050 | g1 l(mm)=+5.9,-0.0,-5.6 tilt=1.00 w=0.049 | maxsep 0.014
+GTSEED 30045 failed_after_lift g0 l(mm)=-3.5,+0.2,+10.3 tilt=1.00 w=0.050 | g1 l(mm)=-5.1,+0.0,+14.4 tilt=1.00 w=0.049 | maxsep 0.027
+GTSEED 30046 success           g0 l(mm)=-5.5,-0.3,-6.6 tilt=1.00 w=0.050 | g1 l(mm)=-7.3,+0.0,-1.3 tilt=1.00 w=0.049 | maxsep 0.011
+GTSEED 30047 failed_after_lift g0 l(mm)=-4.6,-0.4,-7.9 tilt=1.00 w=0.050 | g1 l(mm)=-3.9,-0.0,-1.8 tilt=1.00 w=0.049 | maxsep 0.013
+GTSEED 30048 failed_after_lift g0 l(mm)=-15.5,-0.2,-7.4 tilt=1.00 w=0.048 | g1 l(mm)=-19.4,+0.1,+1.5 tilt=1.00 w=0.045 | maxsep 0.314
+GTSEED 30049 success           g0 l(mm)=-5.1,-0.2,-8.2 tilt=1.00 w=0.050 | g1 l(mm)=-3.8,-0.0,-2.6 tilt=1.00 w=0.049 | maxsep 0.009
+GTSEED 30050 success           g0 l(mm)=-2.1,-0.0,-8.4 tilt=1.00 w=0.049 | g1 l(mm)=-2.5,+0.0,-5.3 tilt=1.00 w=0.049 | maxsep 0.007
+GTSEED 30051 success           g0 l(mm)=-1.1,+0.0,+5.0 tilt=1.00 w=0.049 | g1 l(mm)=-2.8,-0.0,+6.8 tilt=1.00 w=0.049 | maxsep 0.016
+GTSEED 30052 never_lifted      g0 l(mm)=-18.4,-0.3,+2.7 tilt=1.00 w=0.046 | g1 none | maxsep 0.000
+GTSEED 30053 success           g0 l(mm)=-2.7,-0.0,+1.4 tilt=1.00 w=0.049 | g1 l(mm)=-2.7,-0.0,+1.4 tilt=1.00 w=0.049 | maxsep 0.012
+GTSEED 30054 success           g0 l(mm)=-2.0,-0.1,-8.0 tilt=1.00 w=0.050 | g1 l(mm)=-2.6,-0.0,-5.2 tilt=1.00 w=0.049 | maxsep 0.024
+GTSEED 30055 success           g0 l(mm)=-10.9,+0.1,-5.3 tilt=1.00 w=0.049 | g1 l(mm)=-12.2,-0.0,-2.0 tilt=1.00 w=0.049 | maxsep 0.018
+GTSEED 30056 success           g0 l(mm)=-8.6,-0.2,-8.0 tilt=1.00 w=0.050 | g1 l(mm)=-8.3,-0.0,-1.1 tilt=1.00 w=0.049 | maxsep 0.013
+GTSEED 30057 success           g0 l(mm)=-2.6,-0.3,-7.6 tilt=1.00 w=0.050 | g1 l(mm)=-2.3,-0.0,-4.6 tilt=1.00 w=0.049 | maxsep 0.008
+GTSEED 30058 success           g0 l(mm)=-5.5,+0.0,+0.1 tilt=1.00 w=0.049 | g1 l(mm)=-5.9,-0.1,+1.0 tilt=1.00 w=0.049 | maxsep 0.018
+GTSEED 30059 success           g0 l(mm)=+1.0,+0.1,-5.6 tilt=1.00 w=0.049 | g1 l(mm)=+0.9,+0.1,-5.7 tilt=1.00 w=0.049 | maxsep 0.011
+GTSEED 30060 failed_after_lift g0 l(mm)=-6.1,+0.0,+5.6 tilt=1.00 w=0.049 | g1 l(mm)=-6.2,+0.0,+6.4 tilt=1.00 w=0.049 | maxsep 0.021
+GTSEED 30061 success           g0 l(mm)=-8.7,-0.0,-7.7 tilt=1.00 w=0.050 | g1 l(mm)=-8.3,+0.1,+0.1 tilt=1.00 w=0.050 | maxsep 0.016
+GTSEED 30062 success           g0 l(mm)=-1.4,-0.3,-6.8 tilt=1.00 w=0.050 | g1 l(mm)=-2.0,-0.0,-5.3 tilt=1.00 w=0.049 | maxsep 0.012
+GTSEED 30063 success           g0 l(mm)=-8.3,-0.1,+2.8 tilt=1.00 w=0.049 | g1 l(mm)=-8.6,+0.0,+4.1 tilt=1.00 w=0.049 | maxsep 0.022
+GTSEED 30064 success           g0 l(mm)=-5.2,-0.1,-8.2 tilt=1.00 w=0.050 | g1 l(mm)=-4.2,+0.0,-3.3 tilt=1.00 w=0.049 | maxsep 0.009
+GTSEED 30065 failed_after_lift g0 l(mm)=-7.5,-0.3,-7.9 tilt=1.00 w=0.050 | g1 l(mm)=-7.9,+0.0,-0.3 tilt=1.00 w=0.049 | maxsep 0.015
+GTSEED 30066 success           g0 l(mm)=-1.9,-0.1,-5.6 tilt=1.00 w=0.049 | g1 l(mm)=-3.0,-0.0,-3.9 tilt=1.00 w=0.049 | maxsep 0.016
+GTSEED 30067 success           g0 l(mm)=-2.8,-0.0,+7.5 tilt=1.00 w=0.049 | g1 l(mm)=-4.9,-0.1,+9.7 tilt=1.00 w=0.050 | maxsep 0.024
+GTSEED 30068 success           g0 l(mm)=-0.6,-0.3,-6.8 tilt=1.00 w=0.050 | g1 l(mm)=-2.0,+0.1,-5.1 tilt=1.00 w=0.049 | maxsep 0.016
+GTSEED 30069 success           g0 l(mm)=-5.6,+0.2,-6.6 tilt=1.00 w=0.050 | g1 l(mm)=-6.3,-0.0,-4.1 tilt=1.00 w=0.049 | maxsep 0.019
+GTSEED 30070 success           g0 l(mm)=-1.8,+0.0,+2.9 tilt=1.00 w=0.049 | g1 l(mm)=-3.5,+0.0,+5.5 tilt=1.00 w=0.049 | maxsep 0.019
+GTSEED 30071 success           g0 l(mm)=-6.8,-0.3,-7.9 tilt=1.00 w=0.050 | g1 l(mm)=-6.5,-0.0,-2.7 tilt=1.00 w=0.049 | maxsep 0.021
+GTSEED 30072 success           g0 l(mm)=-5.0,-0.1,-3.6 tilt=1.00 w=0.050 | g1 l(mm)=-6.8,+0.0,-0.7 tilt=1.00 w=0.049 | maxsep 0.017
+GTSEED 30073 success           g0 l(mm)=-4.9,-0.3,-7.3 tilt=1.00 w=0.050 | g1 l(mm)=-5.1,+0.1,-2.2 tilt=1.00 w=0.049 | maxsep 0.011
+GTSEED 30074 success           g0 l(mm)=-6.5,+0.1,-2.9 tilt=1.00 w=0.050 | g1 l(mm)=-8.0,-0.1,-0.6 tilt=1.00 w=0.049 | maxsep 0.014
+GTSEED 30075 failed_after_lift g0 l(mm)=-12.9,+0.1,+4.4 tilt=1.00 w=0.049 | g1 l(mm)=-15.8,-0.0,+8.6 tilt=1.00 w=0.047 | maxsep 0.243
+GTSEED 30076 success           g0 l(mm)=-7.6,-0.3,-7.2 tilt=1.00 w=0.050 | g1 l(mm)=-6.5,+0.0,-0.3 tilt=1.00 w=0.049 | maxsep 0.013
+GTSEED 30077 success           g0 l(mm)=-4.0,-0.1,-6.4 tilt=1.00 w=0.050 | g1 l(mm)=-4.8,+0.0,-2.8 tilt=1.00 w=0.049 | maxsep 0.019
+GTSEED 30078 success           g0 l(mm)=-9.3,-0.0,+5.7 tilt=1.00 w=0.049 | g1 l(mm)=-9.4,+0.0,+6.4 tilt=1.00 w=0.049 | maxsep 0.022
+GTSEED 30079 success           g0 l(mm)=+0.1,+0.0,-0.5 tilt=1.00 w=0.050 | g1 l(mm)=-2.3,-0.1,+2.5 tilt=1.00 w=0.049 | maxsep 0.018
+GTSEED 30080 failed_after_lift g0 l(mm)=-12.8,-0.1,-6.5 tilt=1.00 w=0.049 | g1 l(mm)=-14.6,-0.0,-4.2 tilt=1.00 w=0.048 | maxsep 0.139
+GTSEED 30081 success           g0 l(mm)=-8.1,-0.0,+8.4 tilt=1.00 w=0.049 | g1 l(mm)=-9.6,-0.0,+11.4 tilt=1.00 w=0.049 | maxsep 0.026
+GTSEED 30082 success           g0 l(mm)=+0.9,-0.0,-4.7 tilt=1.00 w=0.049 | g1 l(mm)=-1.0,-0.0,-3.5 tilt=1.00 w=0.049 | maxsep 0.010
+GTSEED 30083 success           g0 l(mm)=-9.3,+0.2,-2.7 tilt=1.00 w=0.050 | g1 l(mm)=-9.8,+0.0,-0.3 tilt=1.00 w=0.049 | maxsep 0.019
+GTSEED 30084 success           g0 l(mm)=+1.0,+0.1,+4.0 tilt=1.00 w=0.049 | g1 l(mm)=+1.3,+0.0,+4.1 tilt=1.00 w=0.049 | maxsep 0.018
+GTSEED 30085 success           g0 l(mm)=-1.1,-0.2,-7.3 tilt=1.00 w=0.050 | g1 l(mm)=-1.4,-0.0,-5.0 tilt=1.00 w=0.050 | maxsep 0.020
+GTSEED 30086 success           g0 l(mm)=-2.3,-0.2,-8.3 tilt=1.00 w=0.050 | g1 l(mm)=-2.1,+0.0,-5.1 tilt=1.00 w=0.049 | maxsep 0.016
+GTSEED 30087 success           g0 l(mm)=-4.2,+0.2,-5.2 tilt=1.00 w=0.050 | g1 l(mm)=-5.0,-0.0,-3.4 tilt=1.00 w=0.049 | maxsep 0.029
+GTSEED 30088 success           g0 l(mm)=-2.9,+0.1,-0.6 tilt=1.00 w=0.050 | g1 l(mm)=-4.3,-0.0,+3.1 tilt=1.00 w=0.050 | maxsep 0.016
+GTSEED 30089 success           g0 l(mm)=-7.2,+0.1,-1.1 tilt=1.00 w=0.050 | g1 l(mm)=-8.2,-0.0,+1.1 tilt=1.00 w=0.049 | maxsep 0.017
+GTSEED 30090 success           g0 l(mm)=-6.2,+0.2,-0.3 tilt=1.00 w=0.050 | g1 l(mm)=-8.5,-0.1,+1.8 tilt=1.00 w=0.049 | maxsep 0.013
+GTSEED 30091 failed_after_lift g0 l(mm)=-1.7,-0.2,-7.2 tilt=1.00 w=0.050 | g1 l(mm)=-2.0,+0.0,-4.6 tilt=1.00 w=0.049 | maxsep 0.010
+GTSEED 30092 success           g0 l(mm)=-1.1,-0.1,-8.0 tilt=1.00 w=0.050 | g1 l(mm)=-1.6,+0.0,-5.8 tilt=1.00 w=0.049 | maxsep 0.020
+GTSEED 30093 success           g0 l(mm)=-9.7,+0.1,-3.4 tilt=1.00 w=0.050 | g1 l(mm)=-10.4,-0.0,-2.8 tilt=1.00 w=0.049 | maxsep 0.021
+GTSEED 30094 success           g0 l(mm)=+2.2,-0.2,-8.2 tilt=1.00 w=0.050 | g1 l(mm)=+1.8,+0.0,-5.4 tilt=1.00 w=0.049 | maxsep 0.013
+GTSEED 30095 success           g0 l(mm)=+0.6,+0.0,+5.8 tilt=1.00 w=0.049 | g1 l(mm)=+0.5,+0.0,+6.3 tilt=1.00 w=0.049 | maxsep 0.022
+GTSEED 30096 failed_after_lift g0 l(mm)=-1.6,-0.1,-8.4 tilt=1.00 w=0.050 | g1 l(mm)=-2.1,-0.0,-4.8 tilt=1.00 w=0.049 | maxsep 0.044
+GTSEED 30097 success           g0 l(mm)=-2.4,-0.2,-7.7 tilt=1.00 w=0.050 | g1 l(mm)=-2.1,-0.0,-5.2 tilt=1.00 w=0.049 | maxsep 0.016
+GTSEED 30098 success           g0 l(mm)=+2.1,+0.3,+7.1 tilt=1.00 w=0.050 | g1 l(mm)=+2.2,-0.0,+12.1 tilt=1.00 w=0.049 | maxsep 0.030
+GTSEED 30099 success           g0 l(mm)=-1.8,+0.0,+6.6 tilt=1.00 w=0.049 | g1 l(mm)=-2.4,+0.0,+7.9 tilt=1.00 w=0.049 | maxsep 0.021
+GTSEED 30100 success           g0 l(mm)=-5.2,+0.0,-1.0 tilt=1.00 w=0.050 | g1 l(mm)=-6.2,+0.1,+1.3 tilt=1.00 w=0.049 | maxsep 0.015
+GTSEED 30101 success           g0 l(mm)=-5.1,-0.2,-7.0 tilt=1.00 w=0.050 | g1 l(mm)=-5.1,+0.0,-0.5 tilt=1.00 w=0.049 | maxsep 0.012
+GTSEED 30102 success           g0 l(mm)=-6.3,-0.0,-5.9 tilt=1.00 w=0.050 | g1 l(mm)=-7.5,-0.1,-3.6 tilt=1.00 w=0.049 | maxsep 0.018
+GTSEED 30103 success           g0 l(mm)=+0.8,+1.5,-8.0 tilt=1.00 w=0.052 | g1 l(mm)=+2.7,+0.0,-4.5 tilt=1.00 w=0.049 | maxsep 0.011
+GTSEED 30104 success           g0 l(mm)=-2.3,+0.0,+3.2 tilt=1.00 w=0.049 | g1 l(mm)=-3.8,-0.1,+5.3 tilt=1.00 w=0.049 | maxsep 0.014
+GTSEED 30105 success           g0 l(mm)=+6.5,-0.2,-8.5 tilt=1.00 w=0.050 | g1 l(mm)=+7.7,+0.0,-2.6 tilt=1.00 w=0.049 | maxsep 0.026
+GTSEED 30106 failed_after_lift g0 l(mm)=-12.4,+0.1,-3.7 tilt=1.00 w=0.049 | g1 l(mm)=-14.4,-0.0,-1.6 tilt=1.00 w=0.048 | maxsep 0.169
+GTSEED 30107 success           g0 l(mm)=+1.7,-0.1,-8.8 tilt=1.00 w=0.050 | g1 l(mm)=+1.6,-0.0,-5.8 tilt=1.00 w=0.049 | maxsep 0.010
+GTSEED 30108 success           g0 l(mm)=-8.9,-0.1,-7.4 tilt=1.00 w=0.050 | g1 l(mm)=-8.7,+0.1,+0.2 tilt=1.00 w=0.049 | maxsep 0.017
+GTSEED 30109 success           g0 l(mm)=-4.4,+0.0,+4.9 tilt=1.00 w=0.049 | g1 l(mm)=-4.5,+0.0,+4.7 tilt=1.00 w=0.049 | maxsep 0.016
+GTSEED 30110 success           g0 l(mm)=+0.7,+0.0,-0.1 tilt=1.00 w=0.049 | g1 l(mm)=+0.3,-0.0,+0.3 tilt=1.00 w=0.050 | maxsep 0.016
+GTSEED 30111 success           g0 l(mm)=+4.6,-0.0,-0.3 tilt=1.00 w=0.050 | g1 l(mm)=+3.2,-0.0,+0.9 tilt=1.00 w=0.049 | maxsep 0.018
+GTSEED 30112 success           g0 l(mm)=+0.6,-0.1,-7.7 tilt=1.00 w=0.050 | g1 l(mm)=-0.6,+0.0,-5.4 tilt=1.00 w=0.050 | maxsep 0.011
+GTSEED 30113 success           g0 l(mm)=-6.4,-0.0,+4.5 tilt=1.00 w=0.049 | g1 l(mm)=-7.0,-0.0,+5.8 tilt=1.00 w=0.049 | maxsep 0.021
+GTSEED 30114 success           g0 l(mm)=-3.2,-0.1,-8.2 tilt=1.00 w=0.050 | g1 l(mm)=-1.5,+0.0,-4.7 tilt=1.00 w=0.049 | maxsep 0.007
+GTSEED 30115 success           g0 l(mm)=-6.1,+0.1,-1.9 tilt=1.00 w=0.050 | g1 l(mm)=-7.1,-0.0,+0.1 tilt=1.00 w=0.049 | maxsep 0.013
+GTSEED 30116 success           g0 l(mm)=-10.0,-0.1,-4.0 tilt=1.00 w=0.050 | g1 l(mm)=-9.1,-0.0,+4.3 tilt=1.00 w=0.049 | maxsep 0.020
+GTSEED 30117 success           g0 l(mm)=+2.3,+0.1,-7.6 tilt=1.00 w=0.050 | g1 l(mm)=+0.3,+0.0,-5.1 tilt=1.00 w=0.050 | maxsep 0.009
+GTSEED 30118 success           g0 l(mm)=-4.5,-0.3,-7.4 tilt=1.00 w=0.050 | g1 l(mm)=-4.6,+0.1,-2.2 tilt=1.00 w=0.049 | maxsep 0.012
+GTSEED 30119 success           g0 l(mm)=-4.8,-0.0,-8.2 tilt=1.00 w=0.050 | g1 l(mm)=-3.9,+0.0,-3.7 tilt=1.00 w=0.049 | maxsep 0.014
+GT success           grasp   n=106 | hand-frame mm mean x -3.7 y -0.0 z -2.7 sd 3.8 0.3 5.4 | world mm dx -3.5 dy -0.0 dz +2.9 | tilt 1.000 | width 0.050
+GT success           liftoff n=106 | hand-frame mm mean x -4.2 y -0.0 z +0.2 sd 3.9 0.0 4.7 | world mm dx -4.1 dy -0.0 dz +0.2 | tilt 0.999 | width 0.049
+GT success           maxsep mean 0.017 n=106
+GT failed_after_lift grasp   n=13 | hand-frame mm mean x -8.9 y -0.1 z -3.3 sd 4.9 0.2 6.0 | world mm dx -8.6 dy -0.0 dz +4.0 | tilt 1.000 | width 0.049
+GT failed_after_lift liftoff n=13 | hand-frame mm mean x -10.3 y -0.0 z +1.1 sd 5.8 0.0 5.6 | world mm dx -10.3 dy -0.0 dz -0.1 | tilt 0.999 | width 0.048
+GT failed_after_lift maxsep mean 0.106 n=13
+GT never_lifted      grasp   n= 1 | hand-frame mm mean x -18.4 y -0.3 z +2.7 sd 0.0 0.0 0.0 | world mm dx -18.5 dy +0.2 dz -1.8 | tilt 1.000 | width 0.046
+GT never_lifted      liftoff n=0
+GT never_lifted      maxsep mean 0.000 n=0
+GTX 30000 success           c0=0.0362 tcp=0.0239 eef=0.0239 tgt=0.0295 gate=0
+GTX 30001 success           c0=0.0470 tcp=0.0514 eef=0.0514 tgt=0.0709 gate=0
+GTX 30002 success           c0=0.0468 tcp=0.0445 eef=0.0445 tgt=0.0552 gate=0
+GTX 30003 success           c0=0.0341 tcp=0.0210 eef=0.0210 tgt=0.0270 gate=0
+GTX 30004 success           c0=0.0509 tcp=0.0326 eef=0.0326 tgt=0.0363 gate=0
+GTX 30005 success           c0=0.0433 tcp=0.0589 eef=0.0589 tgt=0.0835 gate=0
+GTX 30006 failed_after_lift c0=0.0475 tcp=0.0290 eef=0.0290 tgt=0.0304 gate=0
+GTX 30007 success           c0=0.0382 tcp=0.0214 eef=0.0214 tgt=0.0270 gate=0
+GTX 30008 success           c0=0.0314 tcp=0.0210 eef=0.0210 tgt=0.0270 gate=0
+GTX 30009 success           c0=0.0427 tcp=0.0374 eef=0.0374 tgt=0.0487 gate=0
+GTX 30010 success           c0=0.0375 tcp=0.0313 eef=0.0313 tgt=0.0456 gate=0
+GTX 30011 success           c0=0.0338 tcp=0.0247 eef=0.0247 tgt=0.0332 gate=0
+GTX 30012 success           c0=0.0325 tcp=0.0216 eef=0.0216 tgt=0.0270 gate=0
+GTX 30013 success           c0=0.0460 tcp=0.0307 eef=0.0307 tgt=0.0348 gate=0
+GTX 30014 success           c0=0.0415 tcp=0.0212 eef=0.0212 tgt=0.0284 gate=0
+GTX 30015 success           c0=0.0383 tcp=0.0559 eef=0.0559 tgt=0.0798 gate=0
+GTX 30016 success           c0=0.0369 tcp=0.0252 eef=0.0252 tgt=0.0342 gate=0
+GTX 30017 success           c0=0.0389 tcp=0.0510 eef=0.0510 tgt=0.0718 gate=0
+GTX 30018 success           c0=0.0442 tcp=0.0208 eef=0.0208 tgt=0.0270 gate=0
+GTX 30019 success           c0=0.0411 tcp=0.0345 eef=0.0345 tgt=0.0406 gate=0
+GTX 30020 success           c0=0.0432 tcp=0.0236 eef=0.0236 tgt=0.0270 gate=0
+GTX 30021 success           c0=0.0420 tcp=0.0238 eef=0.0238 tgt=0.0276 gate=0
+GTX 30022 success           c0=0.0365 tcp=0.0340 eef=0.0340 tgt=0.0438 gate=0
+GTX 30023 success           c0=0.0488 tcp=0.0218 eef=0.0218 tgt=0.0270 gate=0
+GTX 30024 success           c0=0.0469 tcp=0.0335 eef=0.0335 tgt=0.0412 gate=0
+GTX 30025 failed_after_lift c0=0.0384 tcp=0.0235 eef=0.0235 tgt=0.0270 gate=0
+GTX 30026 success           c0=0.0420 tcp=0.0539 eef=0.0539 tgt=0.0716 gate=0
+GTX 30027 success           c0=0.0500 tcp=0.0469 eef=0.0469 tgt=0.0569 gate=0
+GTX 30028 success           c0=0.0478 tcp=0.0438 eef=0.0438 tgt=0.0587 gate=0
+GTX 30029 success           c0=0.0367 tcp=0.0572 eef=0.0572 tgt=0.0821 gate=0
+GTX 30030 success           c0=0.0383 tcp=0.0303 eef=0.0303 tgt=0.0360 gate=0
+GTX 30031 failed_after_lift c0=0.0342 tcp=0.0201 eef=0.0201 tgt=0.0270 gate=0
+GTX 30032 success           c0=0.0545 tcp=0.0456 eef=0.0456 tgt=0.0510 gate=0
+GTX 30033 success           c0=0.0336 tcp=0.0221 eef=0.0221 tgt=0.0270 gate=0
+GTX 30034 success           c0=0.0432 tcp=0.0358 eef=0.0358 tgt=0.0465 gate=0
+GTX 30035 success           c0=0.0462 tcp=0.0347 eef=0.0347 tgt=0.0419 gate=0
+GTX 30036 success           c0=0.0341 tcp=0.0221 eef=0.0221 tgt=0.0270 gate=0
+GTX 30037 success           c0=0.0465 tcp=0.0585 eef=0.0585 tgt=0.0830 gate=0
+GTX 30038 success           c0=0.0441 tcp=0.0213 eef=0.0213 tgt=0.0270 gate=0
+GTX 30039 success           c0=0.0355 tcp=0.0209 eef=0.0209 tgt=0.0270 gate=0
+GTX 30040 success           c0=0.0438 tcp=0.0563 eef=0.0563 tgt=0.0860 gate=0
+GTX 30041 success           c0=0.0357 tcp=0.0216 eef=0.0216 tgt=0.0270 gate=0
+GTX 30042 success           c0=0.0366 tcp=0.0296 eef=0.0296 tgt=0.0380 gate=0
+GTX 30043 success           c0=0.0462 tcp=0.0338 eef=0.0338 tgt=0.0392 gate=0
+GTX 30044 success           c0=0.0319 tcp=0.0210 eef=0.0210 tgt=0.0270 gate=0
+GTX 30045 failed_after_lift c0=0.0528 tcp=0.0409 eef=0.0409 tgt=0.0470 gate=0
+GTX 30046 success           c0=0.0402 tcp=0.0226 eef=0.0226 tgt=0.0270 gate=0
+GTX 30047 failed_after_lift c0=0.0453 tcp=0.0212 eef=0.0212 tgt=0.0270 gate=0
+GTX 30048 failed_after_lift c0=0.0376 tcp=0.0207 eef=0.0207 tgt=0.0270 gate=0
+GTX 30049 success           c0=0.0442 tcp=0.0208 eef=0.0208 tgt=0.0270 gate=0
+GTX 30050 success           c0=0.0299 tcp=0.0212 eef=0.0212 tgt=0.0270 gate=0
+GTX 30051 success           c0=0.0439 tcp=0.0382 eef=0.0382 tgt=0.0481 gate=0
+GTX 30052 never_lifted      c0=0.0520 tcp=0.0316 eef=0.0316 tgt=0.0337 gate=0
+GTX 30053 success           c0=0.0388 tcp=0.0630 eef=0.0630 tgt=0.0899 gate=0
+GTX 30054 success           c0=0.0378 tcp=0.0213 eef=0.0213 tgt=0.0270 gate=0
+GTX 30055 success           c0=0.0406 tcp=0.0239 eef=0.0239 tgt=0.0270 gate=0
+GTX 30056 success           c0=0.0409 tcp=0.0207 eef=0.0207 tgt=0.0270 gate=0
+GTX 30057 success           c0=0.0347 tcp=0.0217 eef=0.0217 tgt=0.0270 gate=0
+GTX 30058 success           c0=0.0420 tcp=0.0383 eef=0.0383 tgt=0.0530 gate=0
+GTX 30059 success           c0=0.0240 tcp=0.0614 eef=0.0614 tgt=0.0956 gate=0
+GTX 30060 failed_after_lift c0=0.0478 tcp=0.0492 eef=0.0492 tgt=0.0659 gate=0
+GTX 30061 success           c0=0.0324 tcp=0.0209 eef=0.0209 tgt=0.0270 gate=0
+GTX 30062 success           c0=0.0444 tcp=0.0227 eef=0.0227 tgt=0.0291 gate=0
+GTX 30063 success           c0=0.0489 tcp=0.0352 eef=0.0352 tgt=0.0451 gate=0
+GTX 30064 success           c0=0.0402 tcp=0.0207 eef=0.0207 tgt=0.0270 gate=0
+GTX 30065 failed_after_lift c0=0.0438 tcp=0.0209 eef=0.0209 tgt=0.0270 gate=0
+GTX 30066 success           c0=0.0329 tcp=0.0251 eef=0.0251 tgt=0.0329 gate=0
+GTX 30067 success           c0=0.0438 tcp=0.0421 eef=0.0421 tgt=0.0522 gate=0
+GTX 30068 success           c0=0.0414 tcp=0.0228 eef=0.0228 tgt=0.0270 gate=0
+GTX 30069 success           c0=0.0406 tcp=0.0227 eef=0.0227 tgt=0.0273 gate=0
+GTX 30070 success           c0=0.0438 tcp=0.0343 eef=0.0343 tgt=0.0402 gate=0
+GTX 30071 success           c0=0.0435 tcp=0.0211 eef=0.0211 tgt=0.0270 gate=0
+GTX 30072 success           c0=0.0375 tcp=0.0260 eef=0.0260 tgt=0.0325 gate=0
+GTX 30073 success           c0=0.0395 tcp=0.0218 eef=0.0218 tgt=0.0270 gate=0
+GTX 30074 success           c0=0.0440 tcp=0.0266 eef=0.0266 tgt=0.0293 gate=0
+GTX 30075 failed_after_lift c0=0.0489 tcp=0.0334 eef=0.0334 tgt=0.0376 gate=0
+GTX 30076 success           c0=0.0429 tcp=0.0216 eef=0.0216 tgt=0.0298 gate=0
+GTX 30077 success           c0=0.0369 tcp=0.0231 eef=0.0231 tgt=0.0270 gate=0
+GTX 30078 success           c0=0.0437 tcp=0.0507 eef=0.0507 tgt=0.0678 gate=0
+GTX 30079 success           c0=0.0422 tcp=0.0299 eef=0.0299 tgt=0.0358 gate=0
+GTX 30080 failed_after_lift c0=0.0316 tcp=0.0223 eef=0.0223 tgt=0.0270 gate=0
+GTX 30081 success           c0=0.0529 tcp=0.0380 eef=0.0380 tgt=0.0423 gate=0
+GTX 30082 success           c0=0.0313 tcp=0.0317 eef=0.0317 tgt=0.0449 gate=0
+GTX 30083 success           c0=0.0445 tcp=0.0266 eef=0.0266 tgt=0.0289 gate=0
+GTX 30084 success           c0=0.0420 tcp=0.0609 eef=0.0609 tgt=0.0816 gate=0
+GTX 30085 success           c0=0.0353 tcp=0.0222 eef=0.0222 tgt=0.0270 gate=0
+GTX 30086 success           c0=0.0334 tcp=0.0210 eef=0.0210 tgt=0.0270 gate=0
+GTX 30087 success           c0=0.0447 tcp=0.0244 eef=0.0244 tgt=0.0270 gate=0
+GTX 30088 success           c0=0.0454 tcp=0.0293 eef=0.0293 tgt=0.0342 gate=0
+GTX 30089 success           c0=0.0408 tcp=0.0282 eef=0.0282 tgt=0.0316 gate=0
+GTX 30090 success           c0=0.0496 tcp=0.0291 eef=0.0291 tgt=0.0317 gate=0
+GTX 30091 failed_after_lift c0=0.0401 tcp=0.0222 eef=0.0222 tgt=0.0270 gate=0
+GTX 30092 success           c0=0.0340 tcp=0.0214 eef=0.0214 tgt=0.0270 gate=0
+GTX 30093 success           c0=0.0442 tcp=0.0258 eef=0.0258 tgt=0.0270 gate=0
+GTX 30094 success           c0=0.0371 tcp=0.0215 eef=0.0215 tgt=0.0270 gate=0
+GTX 30095 success           c0=0.0439 tcp=0.0510 eef=0.0510 tgt=0.0666 gate=0
+GTX 30096 failed_after_lift c0=0.0274 tcp=0.0208 eef=0.0208 tgt=0.0270 gate=0
+GTX 30097 success           c0=0.0474 tcp=0.0216 eef=0.0216 tgt=0.0278 gate=0
+GTX 30098 success           c0=0.0487 tcp=0.0372 eef=0.0372 tgt=0.0409 gate=0
+GTX 30099 success           c0=0.0471 tcp=0.0431 eef=0.0431 tgt=0.0527 gate=0
+GTX 30100 success           c0=0.0442 tcp=0.0287 eef=0.0287 tgt=0.0336 gate=0
+GTX 30101 success           c0=0.0397 tcp=0.0222 eef=0.0222 tgt=0.0270 gate=0
+GTX 30102 success           c0=0.0385 tcp=0.0242 eef=0.0242 tgt=0.0318 gate=0
+GTX 30103 success           c0=0.0302 tcp=0.0216 eef=0.0216 tgt=0.0270 gate=0
+GTX 30104 success           c0=0.0457 tcp=0.0347 eef=0.0347 tgt=0.0423 gate=0
+GTX 30105 success           c0=0.0345 tcp=0.0216 eef=0.0216 tgt=0.0270 gate=0
+GTX 30106 failed_after_lift c0=0.0455 tcp=0.0252 eef=0.0252 tgt=0.0275 gate=0
+GTX 30107 success           c0=0.0348 tcp=0.0208 eef=0.0208 tgt=0.0270 gate=0
+GTX 30108 success           c0=0.0417 tcp=0.0214 eef=0.0214 tgt=0.0270 gate=0
+GTX 30109 success           c0=0.0419 tcp=0.0704 eef=0.0704 tgt=0.0979 gate=0
+GTX 30110 success           c0=0.0477 tcp=0.0343 eef=0.0343 tgt=0.0483 gate=0
+GTX 30111 success           c0=0.0500 tcp=0.0299 eef=0.0299 tgt=0.0324 gate=0
+GTX 30112 success           c0=0.0386 tcp=0.0219 eef=0.0219 tgt=0.0270 gate=0
+GTX 30113 success           c0=0.0443 tcp=0.0411 eef=0.0411 tgt=0.0508 gate=0
+GTX 30114 success           c0=0.0390 tcp=0.0210 eef=0.0210 tgt=0.0276 gate=0
+GTX 30115 success           c0=0.0430 tcp=0.0274 eef=0.0274 tgt=0.0309 gate=0
+GTX 30116 success           c0=0.0465 tcp=0.0249 eef=0.0249 tgt=0.0299 gate=0
+GTX 30117 success           c0=0.0375 tcp=0.0223 eef=0.0223 tgt=0.0270 gate=0
+GTX 30118 success           c0=0.0392 tcp=0.0218 eef=0.0218 tgt=0.0270 gate=0
+GTX 30119 success           c0=0.0460 tcp=0.0209 eef=0.0209 tgt=0.0270 gate=0
+GATED episodes: 0, of which success 0
+cup lifted above 6 cm in 119/120 episodes
+strict success (cup not still held at the end): 106/120
+outcome breakdown:
+  success                                       106
+  slipped_from_closed_grip_far_from_saucer      5
+  released_on_saucer_then_disturbed             4
+  released_far_from_saucer                      2
+  released_on_saucer_then_SAUCER_PUSHED_AWAY    1
+  slipped_from_closed_grip_near_saucer          1
+  never_lifted                                  1
+saved /home/iitgn/umi_mujoco/eval_results/results.json
