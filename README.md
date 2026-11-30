@@ -542,7 +542,7 @@ Built on [UMI: Universal Manipulation Interface](https://umi-gripper.github.io/)
 
 **Authors and contact:** Ayushi Agrawal ([@ayushi2577](https://github.com/ayushi2577)) · Shivani Srivastava ([@shivanisrivastava-01](https://github.com/shivanisrivastava-01))
 
-**License:** not yet decided. Until a `LICENSE` file is added, all rights are reserved by the authors.
+**License:** MIT (see [LICENSE](LICENSE)).
 
 <div align="center">
 <sub>If something here is wrong or unclear, please open an issue. Every number in this README can be traced to a log in <code>results/logs/</code>.</sub>
